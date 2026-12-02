@@ -5,7 +5,7 @@ from pathlib import Path
 
 REPO_ROOT: Path = Path(__file__).resolve().parents[2]
 
-DEFAULT_SBL_HOME = Path("E:/sbl")
+DEFAULT_SBL_HOME = REPO_ROOT / ".sbl"  # git-ignored
 
 
 def sbl_home() -> Path:

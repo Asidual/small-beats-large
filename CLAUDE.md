@@ -64,8 +64,9 @@ agent by the harness.
 
 ## Environment notes
 
-- Windows 11; large files (models, caches, raw downloads) live under `SBL_HOME`, default
-  `E:\sbl` (C: is short on space).
+- Windows 11; large files (models, tools, raw downloads, the training environment) live under
+  `SBL_HOME`, default `.sbl/` inside the repository (git-ignored). The author asked to keep
+  everything local to the repository: do not put project files on other drives.
 - Python is managed by uv (`uv run ...`); the CLI is `uv run sbl <stage>`.
 - Write files UTF-8 without BOM, LF line endings. Do not rewrite files with Windows PowerShell 5.1
   `Get-Content`/`Set-Content` (it corrupts UTF-8); use Python, the Bash tool, or an editor. Do not

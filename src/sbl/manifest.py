@@ -34,7 +34,7 @@ def portable_path(path: Path) -> str:
     Absolute paths would carry the local user name and break when the repository moves.
     """
     path = path.resolve()
-    for root, prefix in ((REPO_ROOT, ""), (sbl_home().resolve(), "$SBL_HOME/")):
+    for root, prefix in ((sbl_home().resolve(), "$SBL_HOME/"), (REPO_ROOT, "")):
         try:
             return prefix + path.relative_to(root.resolve()).as_posix()
         except ValueError:

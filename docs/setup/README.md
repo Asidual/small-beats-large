@@ -18,12 +18,13 @@ Other machines work; latency and memory numbers will differ.
 - Git.
 - [uv](https://docs.astral.sh/uv/) (installs and manages Python; the project pins Python 3.12 in
   `.python-version`).
-- About 60–80 GB free disk for models and caches, on the drive `SBL_HOME` points to.
+- About 60–80 GB free disk for models and caches, on the drive holding the repository.
 
 ## Steps
 
 1. Clone the repository.
-2. Set `SBL_HOME` to a folder on a drive with enough space (default `E:\sbl`).
+2. Large files go to `.sbl/` inside the repository (git-ignored). To put them elsewhere, set
+   `SBL_HOME`.
 3. `uv sync` in the repository root.
 4. Copy `.env.example` to `.env` and fill the API keys listed in `assets.md` (free tiers only).
 5. Download the tools and models listed in `assets.md` into the listed paths.

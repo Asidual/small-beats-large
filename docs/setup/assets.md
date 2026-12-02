@@ -4,7 +4,8 @@ Every tool, model, dataset or source snapshot this project downloads is listed h
 can be rebuilt on another machine. Add a row when you download something; never remove rows
 (mark them `removed` with a date instead).
 
-Paths are relative to `SBL_HOME` (default `E:\sbl`) unless they start with the repository root.
+Paths are relative to `SBL_HOME` (default `.sbl/` in the repository, git-ignored) unless they start
+with the repository root.
 
 ## Tools
 

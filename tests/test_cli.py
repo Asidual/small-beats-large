@@ -3,7 +3,7 @@ from pathlib import Path
 from typer.testing import CliRunner
 
 from sbl.cli import app
-from sbl.paths import sbl_home
+from sbl.paths import REPO_ROOT, sbl_home
 
 
 def test_help_lists_version():
@@ -19,7 +19,7 @@ def test_sbl_home_env(monkeypatch, tmp_path):
 
 def test_sbl_home_default(monkeypatch):
     monkeypatch.delenv("SBL_HOME", raising=False)
-    assert sbl_home() == Path("E:/sbl")
+    assert sbl_home() == REPO_ROOT / ".sbl"
 
 
 def test_testset_check_cli(tmp_path):

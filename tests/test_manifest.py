@@ -32,3 +32,11 @@ def test_paths_are_portable(tmp_path, monkeypatch):
     assert portable_path(REPO_ROOT / "data" / "x.jsonl") == "data/x.jsonl"
     assert portable_path(tmp_path / "home" / "raw" / "a.html") == "$SBL_HOME/raw/a.html"
     assert portable_path(tmp_path / "elsewhere" / "b.txt") == "b.txt"
+
+
+def test_default_home_inside_repo_is_still_sbl_home(monkeypatch):
+    from sbl.manifest import portable_path
+    from sbl.paths import REPO_ROOT
+
+    monkeypatch.delenv("SBL_HOME", raising=False)
+    assert portable_path(REPO_ROOT / ".sbl" / "raw" / "a.html") == "$SBL_HOME/raw/a.html"
