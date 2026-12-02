@@ -268,3 +268,33 @@ def dedup_cmd(
     typer.echo(" ".join(f"{k}={v}" for k, v in report["counts"].items()))
     if ep is None:
         typer.echo("note: embedding check skipped (no --embed-endpoint); paraphrases not caught")
+
+
+devset_app = typer.Typer(no_args_is_help=True, help="Synthetic dev set and few-shot examples.")
+app.add_typer(devset_app, name="devset")
+
+
+@devset_app.command("build")
+def devset_build(
+    pool: list[str] = typer.Option(..., help="Deduplicated pilot items (JSONL); repeatable."),  # noqa: B008
+    n_dev: int = typer.Option(60),
+    n_fewshot: int = typer.Option(10),
+    seed: int = typer.Option(13),
+    dev_out: str = typer.Option(None, help="Default: data/devset/dev_synth.v1.jsonl."),
+    fewshot_out: str = typer.Option(None, help="Default: prompts/fewshot.v1.jsonl."),
+) -> None:
+    """Pick the synthetic dev items and the few-shot examples from the pilot pool."""
+    from pathlib import Path
+
+    from sbl.devset import FewShotError, build
+    from sbl.paths import REPO_ROOT
+
+    dev_path = Path(dev_out) if dev_out else REPO_ROOT / "data" / "devset" / "dev_synth.v1.jsonl"
+    shots_path = Path(fewshot_out) if fewshot_out else REPO_ROOT / "prompts" / "fewshot.v1.jsonl"
+    try:
+        report = build([Path(p) for p in pool], dev_path, shots_path, n_dev, n_fewshot, seed)
+    except (FewShotError, FileExistsError, ValueError) as e:
+        typer.echo(f"Not built: {e}")
+        raise typer.Exit(1) from None
+    for k, v in report.items():
+        typer.echo(f"{k}: {v}")

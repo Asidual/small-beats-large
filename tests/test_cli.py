@@ -66,3 +66,21 @@ def test_dedup_cli(tmp_path):
     assert result.exit_code == 0, result.stdout
     assert "flagged=1" in result.stdout and "kept=1" in result.stdout
     assert "embedding check skipped" in result.stdout
+
+
+def test_devset_cli_reports_missing_coverage(tmp_path):
+    from sbl.data import Item, write_jsonl
+    from sbl.schema import RouterOutput
+
+    gold = RouterOutput(intent="qa", acts=["gdpr"], complexity="simple", search_query="q")
+    items = [
+        Item(id=f"s-{i}", text=f"t {i}", lang="it", origin="synthetic", source="s", gold=gold)
+        for i in range(30)
+    ]
+    write_jsonl(tmp_path / "pool.jsonl", items)
+    args = ["devset", "build", "--pool", str(tmp_path / "pool.jsonl"), "--n-dev", "5"]
+    args += ["--dev-out", str(tmp_path / "d.jsonl"), "--fewshot-out", str(tmp_path / "f.jsonl")]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 1
+    assert "no candidate for" in result.stdout and "assessment it" in result.stdout
+    assert not (tmp_path / "d.jsonl").exists()

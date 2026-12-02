@@ -56,10 +56,14 @@ Last updated: 2026-12-02
   or dev items (character 5-gram Jaccard ≥ 0.5, or embedding cosine ≥ 0.90 when an embedding
   endpoint is given) and writes a report with every flagged pair. Thresholds are starting
   points, to be checked on the pilot. The embedding model is not downloaded yet.
+- 2026-12-02 — Task 12: `sbl devset build` picks, from the deduplicated pilot, 10 few-shot
+  examples covering every intent, both languages, every act and a multi-hop question, and a
+  60-item synthetic dev set stratified by language and intent; files are written once
+  (`data/devset/dev_synth.v1.jsonl`, `prompts/fewshot.v1.jsonl`). Real build waits for the pilot.
 
 ## Next
 
-1. Tasks 12–14 (dev set and few-shot, evaluation runner, metrics).
+1. Tasks 13–14 (evaluation runner, metrics and measurements).
 2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
    `sbl testset freeze`, committed with the author's OK.
 3. Real pilot generation (needs the frozen test set and the choice of generator model), then task 15.

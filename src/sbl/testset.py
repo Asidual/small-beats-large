@@ -128,7 +128,7 @@ def check(public_yaml: Path, author_yaml: Path) -> list[str]:
     return _collect(public_yaml, author_yaml)[1]
 
 
-def _stratified(pool: list[Item], n: int, seed: int) -> list[Item]:
+def stratified_sample(pool: list[Item], n: int, seed: int) -> list[Item]:
     """Pick n items keeping each (lang, intent) cell's share (largest-remainder rounding)."""
     cells: dict[tuple[str, str], list[Item]] = defaultdict(list)
     for it in sorted(pool, key=lambda x: x.id):
@@ -205,7 +205,7 @@ def build(
     if problems:
         raise BuildError(problems)
 
-    dev = sorted(_stratified(eligible, dev_public_n, seed), key=lambda x: x.id)
+    dev = sorted(stratified_sample(eligible, dev_public_n, seed), key=lambda x: x.id)
     dev_ids = {it.id for it in dev}
     test = sorted((it for it in items if it.id not in dev_ids), key=lambda x: x.id)
 
