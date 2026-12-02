@@ -113,3 +113,23 @@ def test_repo_endpoints_file_loads():
 
     eps = load_endpoints(REPO_ROOT / "configs" / "endpoints.yaml")
     assert eps and all(e.name == k for k, e in eps.items())
+
+
+def test_served_model_local(fake_api):
+    body = (
+        b'{"model_path": "E:/sbl/models/X-Q4_K_M.gguf", "build_info": "b1-abc", "model_alias": "a"}'
+    )
+    fake_api.get_routes = {"/props": json_reply_raw(body)}
+    info = llm.served_model(ep(fake_api.url))
+    assert info == {"model_file": "X-Q4_K_M.gguf", "server_build": "b1-abc"}
+
+
+def test_served_model_not_llama_server(fake_api):
+    assert llm.served_model(ep(fake_api.url)) == {}
+    assert llm.served_model(ep(fake_api.url, local=False)) == {}
+
+
+def json_reply_raw(body: bytes):
+    from fake_api import Reply
+
+    return Reply(body=body)

@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 from typing import Literal
 
+import httpx
 import openai
 import yaml
 from pydantic import BaseModel
@@ -154,3 +155,24 @@ def embed(ep: Endpoint, texts: list[str]) -> list[list[float]]:
     _respect_interval(ep)
     result = _client(ep).embeddings.create(model=ep.model, input=texts)
     return [d.embedding for d in sorted(result.data, key=lambda d: d.index)]
+
+
+def served_model(ep: Endpoint) -> dict:
+    """For a local llama-server, the model file and server build it is actually serving.
+
+    The endpoint's `model` is only an alias; manifests record this so a run names its model.
+    Returns {} for remote endpoints or servers without `/props`.
+    """
+    if not ep.local:
+        return {}
+    root = ep.base_url.rstrip("/").removesuffix("/v1")
+    try:
+        r = httpx.get(f"{root}/props", timeout=10)
+        r.raise_for_status()
+        props = r.json()
+    except (httpx.HTTPError, ValueError):
+        return {}
+    path = props.get("model_path")
+    if not path:
+        return {}
+    return {"model_file": Path(path).name, "server_build": props.get("build_info")}

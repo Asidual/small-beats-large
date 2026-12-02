@@ -90,7 +90,7 @@ def prefill_cmd(
     from collections import Counter
 
     from sbl.data import read_jsonl
-    from sbl.llm import load_endpoints
+    from sbl.llm import load_endpoints, served_model
     from sbl.manifest import write_manifest
     from sbl.paths import REPO_ROOT
     from sbl.prefill import prefill, sample_candidates, write_review_file
@@ -111,7 +111,13 @@ def prefill_cmd(
         "prefill",
         [cand_path],
         [out],
-        {"endpoint": ep.model_dump(mode="json"), "sample": sample, "seed": seed, "failed": failed},
+        {
+            "endpoint": ep.model_dump(mode="json"),
+            "served": served_model(ep),
+            "sample": sample,
+            "seed": seed,
+            "failed": failed,
+        },
     )
     typer.echo(f"{len(rows)} rows, {failed} failed; languages {Counter(r['lang'] for r in rows)}")
 
