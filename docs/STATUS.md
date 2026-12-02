@@ -16,6 +16,7 @@ Last updated: 2026-12-02
 - 2026-12-02 — `CLAUDE.md`, this file, setup guide and asset inventory added.
 - 2026-12-02 — Task 2: Python package `sbl`, CLI `uv run sbl --version`, tests and lint (branch `m0-m1-harness`).
 - 2026-12-02 — Task 3: router schema `schema/router.v1.json`, labelling rules in code, `docs/labelling-guide.md`.
+- 2026-12-02 — Task 4: `Item` model, UTF-8-safe JSONL/YAML I/O, stage manifests.
 
 ## Next
 
