@@ -20,3 +20,29 @@ def test_sbl_home_env(monkeypatch, tmp_path):
 def test_sbl_home_default(monkeypatch):
     monkeypatch.delenv("SBL_HOME", raising=False)
     assert sbl_home() == Path("E:/sbl")
+
+
+def test_testset_check_cli(tmp_path):
+    from sbl.data import write_yaml_list
+
+    pub, auth = tmp_path / "p.yaml", tmp_path / "a.yaml"
+    write_yaml_list(pub, [])
+    row = {
+        "id": "a-001",
+        "text": "Ciao?",
+        "lang": "it",
+        "intent": "out_of_scope",
+        "acts": ["gdpr"],
+        "complexity": "simple",
+        "search_query": "",
+    }
+    write_yaml_list(auth, [row])
+    args = ["testset", "check", "--public", str(pub), "--author", str(auth)]
+    bad = CliRunner().invoke(app, args)
+    assert bad.exit_code == 1
+    assert "a-001: out_of_scope requires empty acts" in bad.stdout
+    row["acts"] = []
+    write_yaml_list(auth, [row])
+    ok = CliRunner().invoke(app, args)
+    assert ok.exit_code == 0
+    assert "no problems" in ok.stdout

@@ -20,15 +20,26 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 5: client for OpenAI-compatible endpoints (streaming timing, retries, quota stop), `configs/endpoints.yaml`, `.env.example`.
 - 2026-12-02 — Task 6: `sbl sources faq` collected 547 candidate questions (285 distinct questions, 262 with both IT and EN versions; 416 in scope, 131 near-miss out of scope) from 12 Commission/EDPB pages → `data/sources/faq/`; attribution in `data/sources/ATTRIBUTION.md`.
 - 2026-12-02 — Spike (partial): llama.cpp b12921 Vulkan sees ~48 GB of GPU-usable memory; Qwen3.5-2B Q4_K_M ~109 tok/s generation (provisional: GPU shared with another session); schema-constrained JSON works.
+- 2026-12-02 — Task 7 (code): `sbl prefill` samples ~210 public questions (one language version
+  per translation pair, ~15% near-miss out of scope) and pre-fills labels with a local model;
+  author files `data/labelling/author_items.yaml` and `docs/labelling-howto.md`. Real run waits
+  for the Qwen3.5-35B-A3B download.
+- 2026-12-02 — Stage manifests now record portable paths (repo-relative or `$SBL_HOME/...`).
+- 2026-12-02 — Task 8: `sbl testset check` (every problem with item id and rule) and
+  `sbl testset build` (test set, 40-item stratified public dev set, `cells.md`, manifests;
+  contested items never in dev; translation pairs never split).
 
 ## Next
 
-1. Task 1 (spike): needs the author's OK for downloads (llama.cpp Vulkan build, small GGUF models).
-2. Task 7–8: pre-fill labels, test set check → the author starts labelling (~10 h).
+1. Finish the spike (Task 1): 35B memory check once the download ends, 2B benchmark on an idle
+   GPU, training feasibility on this machine (needs the author's OK for the PyTorch download).
+2. Real `sbl prefill` run → hand `public_review.yaml` and `author_items.yaml` to the author
+   (~10 h of labelling, see `docs/labelling-howto.md`).
+3. Task 9 (freeze guard), then tasks 10–15.
 
 ## Waiting on the author
 
-- OK for each download (listed when needed).
+- OK for each further download (listed when needed).
 - Labelling, after task 7.
 - A free-tier API account for the "frontier" row (task 15).
 

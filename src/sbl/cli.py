@@ -87,3 +87,67 @@ def prefill_cmd(
         {"endpoint": ep.model_dump(mode="json"), "sample": sample, "seed": seed, "failed": failed},
     )
     typer.echo(f"{len(rows)} rows, {failed} failed; languages {Counter(r['lang'] for r in rows)}")
+
+
+testset_app = typer.Typer(no_args_is_help=True, help="Check, build and freeze the test set.")
+app.add_typer(testset_app, name="testset")
+
+_LABELLING = "data/labelling"
+
+
+def _labelling_paths(public: str | None, author: str | None):
+    from pathlib import Path
+
+    from sbl.paths import REPO_ROOT
+
+    return (
+        Path(public) if public else REPO_ROOT / _LABELLING / "public_review.yaml",
+        Path(author) if author else REPO_ROOT / _LABELLING / "author_items.yaml",
+    )
+
+
+@testset_app.command("check")
+def testset_check(
+    public: str = typer.Option(None, help="Default: data/labelling/public_review.yaml."),
+    author: str = typer.Option(None, help="Default: data/labelling/author_items.yaml."),
+) -> None:
+    """List every labelling problem with the item id and the rule broken."""
+    from sbl.testset import check
+
+    problems = check(*_labelling_paths(public, author))
+    for p in problems:
+        typer.echo(p)
+    if problems:
+        typer.echo(f"{len(problems)} problem(s)")
+        raise typer.Exit(1)
+    typer.echo("no problems")
+
+
+@testset_app.command("build")
+def testset_build(
+    public: str = typer.Option(None, help="Default: data/labelling/public_review.yaml."),
+    author: str = typer.Option(None, help="Default: data/labelling/author_items.yaml."),
+    out: str = typer.Option(None, help="Output root. Default: data/."),
+    dev_public_n: int = typer.Option(40, help="Public items moved to the dev set."),
+    seed: int = typer.Option(13),
+) -> None:
+    """Build data/testset/test.v1.jsonl, data/devset/dev_public.v1.jsonl and cells.md."""
+    from pathlib import Path
+
+    from sbl.paths import REPO_ROOT
+    from sbl.testset import BuildError, build
+
+    try:
+        report = build(
+            *_labelling_paths(public, author),
+            Path(out) if out else REPO_ROOT / "data",
+            dev_public_n=dev_public_n,
+            seed=seed,
+        )
+    except BuildError as e:
+        for p in e.problems:
+            typer.echo(p)
+        typer.echo(f"{len(e.problems)} problem(s); nothing written")
+        raise typer.Exit(1) from None
+    for k, v in report.items():
+        typer.echo(f"{k}: {v}")
