@@ -298,3 +298,42 @@ def devset_build(
         raise typer.Exit(1) from None
     for k, v in report.items():
         typer.echo(f"{k}: {v}")
+
+
+eval_app = typer.Typer(no_args_is_help=True, help="Run and score evaluation configurations.")
+app.add_typer(eval_app, name="eval")
+
+
+@eval_app.command("run")
+def eval_run(
+    config: str = typer.Option(..., help="Configuration YAML, e.g. configs/eval/<name>.yaml."),
+    split: str = typer.Option("dev", help="dev or test."),
+    out: str = typer.Option(None, help="Default: results/<split>/<config name>.jsonl."),
+    final: bool = typer.Option(False, "--final", help="Required for the test split (run once)."),
+) -> None:
+    """Ask the configured model every item of a split; resumes if interrupted."""
+    from pathlib import Path
+
+    from sbl.evaluate.run import EvalAborted, load_config, load_split, run
+    from sbl.freeze import NotFrozen
+    from sbl.llm import QuotaExhausted
+    from sbl.paths import REPO_ROOT
+
+    if split not in ("dev", "test"):
+        typer.echo(f"Unknown split {split!r}: use dev or test.")
+        raise typer.Exit(2)
+    if split == "test" and not final:
+        typer.echo("The test split is run once, at the end: pass --final to confirm.")
+        raise typer.Exit(2)
+    cfg = load_config(Path(config))
+    out_path = Path(out) if out else REPO_ROOT / "results" / split / f"{cfg.name}.jsonl"
+    try:
+        items = load_split(split)
+        run(cfg, items, out_path)
+    except (NotFrozen, FileNotFoundError) as e:
+        typer.echo(f"Not run: {e}")
+        raise typer.Exit(1) from None
+    except (EvalAborted, QuotaExhausted) as e:
+        typer.echo(f"Stopped, rerun to resume: {e}")
+        raise typer.Exit(1) from None
+    typer.echo(f"{len(items)} items → {out_path}")

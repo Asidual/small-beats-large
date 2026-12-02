@@ -1,0 +1,9 @@
+# Configuration 1: frontier model through a free API tier, few-shot prompt (design, 7).
+name: frontier-free
+endpoint: frontier-free
+prompt: fewshot
+fewshot_path: prompts/fewshot.v1.jsonl
+constrained: true
+max_tokens: 256
+temperature: 0.0
+warmup: 0  # remote: warm-up calls would only spend free quota

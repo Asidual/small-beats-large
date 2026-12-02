@@ -1,0 +1,9 @@
+# Configuration 3 without constrained decoding: measures the invalid-JSON rate (design, 7).
+name: small-qwen3.5-2b-fewshot-unconstrained
+endpoint: local-small
+prompt: fewshot
+fewshot_path: prompts/fewshot.v1.jsonl
+constrained: false
+max_tokens: 256
+temperature: 0.0
+warmup: 3

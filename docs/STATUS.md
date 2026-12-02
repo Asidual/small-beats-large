@@ -60,10 +60,18 @@ Last updated: 2026-12-02
   examples covering every intent, both languages, every act and a multi-hop question, and a
   60-item synthetic dev set stratified by language and intent; files are written once
   (`data/devset/dev_synth.v1.jsonl`, `prompts/fewshot.v1.jsonl`). Real build waits for the pilot.
+- 2026-12-02 — Task 13: `sbl eval run --config configs/eval/<name>.yaml --split dev` asks one
+  configuration every item and appends one prediction per item (raw text, parsed labels or none,
+  latency, time to first token, tokens), so a stopped run resumes. Server errors stop the run
+  instead of being scored as wrong answers. Warm-up calls are not recorded. The manifest records
+  the configuration, the model file the server loaded and any other inference process running
+  (latency next to one is not clean). `--split test` needs `--final` and a frozen, committed test
+  set. Prompts: `prompts/router_fewshot.v1.md` (+ labelling guide + few-shot examples) and
+  `prompts/router_short.v1.md`; configurations in `configs/eval/`. No real run yet (dev set not built).
 
 ## Next
 
-1. Tasks 13–14 (evaluation runner, metrics and measurements).
+1. Task 14 (metrics with bootstrap intervals, latency, memory and cost).
 2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
    `sbl testset freeze`, committed with the author's OK.
 3. Real pilot generation (needs the frozen test set and the choice of generator model), then task 15.

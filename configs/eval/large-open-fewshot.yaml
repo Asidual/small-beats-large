@@ -1,0 +1,10 @@
+# Configuration 2: larger open model of the same family as the small one, few-shot, no
+# fine-tuning (design, 7). Served by llama-server on the local-large endpoint (Qwen3.5-9B).
+name: large-open-fewshot
+endpoint: local-large
+prompt: fewshot
+fewshot_path: prompts/fewshot.v1.jsonl
+constrained: true
+max_tokens: 256
+temperature: 0.0
+warmup: 3

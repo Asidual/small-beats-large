@@ -1,0 +1,10 @@
+# Configuration 3: small base model, same few-shot prompt, no fine-tuning (design, 7).
+# Served by llama-server on the local-small endpoint (Qwen3.5-2B Q4_K_M).
+name: small-qwen3.5-2b-fewshot
+endpoint: local-small
+prompt: fewshot
+fewshot_path: prompts/fewshot.v1.jsonl
+constrained: true
+max_tokens: 256
+temperature: 0.0
+warmup: 3
