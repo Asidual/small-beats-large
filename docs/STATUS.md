@@ -18,11 +18,13 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 3: router schema `schema/router.v1.json`, labelling rules in code, `docs/labelling-guide.md`.
 - 2026-12-02 — Task 4: `Item` model, UTF-8-safe JSONL/YAML I/O, stage manifests.
 - 2026-12-02 — Task 5: client for OpenAI-compatible endpoints (streaming timing, retries, quota stop), `configs/endpoints.yaml`, `.env.example`.
+- 2026-12-02 — Task 6: `sbl sources faq` collected 547 candidate questions (285 distinct questions, 262 with both IT and EN versions; 416 in scope, 131 near-miss out of scope) from 12 Commission/EDPB pages → `data/sources/faq/`; attribution in `data/sources/ATTRIBUTION.md`.
+- 2026-12-02 — Spike (partial): llama.cpp b12921 Vulkan sees ~48 GB of GPU-usable memory; Qwen3.5-2B Q4_K_M ~109 tok/s generation (provisional: GPU shared with another session); schema-constrained JSON works.
 
 ## Next
 
 1. Task 1 (spike): needs the author's OK for downloads (llama.cpp Vulkan build, small GGUF models).
-2. Task 6–8: collect public Q&A, pre-fill labels, test set check → the author starts labelling (~10 h).
+2. Task 7–8: pre-fill labels, test set check → the author starts labelling (~10 h).
 
 ## Waiting on the author
 

@@ -1,0 +1,41 @@
+{
+  "stage": "sources-faq",
+  "timestamp_utc": "2026-12-02T12:42:03+00:00",
+  "git_commit": "e5878cabd46c3359d47b26a3a77744a1c5731386",
+  "git_dirty": true,
+  "python": "3.12.14",
+  "inputs": [],
+  "outputs": [
+    {
+      "path": "C:\\Users\\alaudisa\\Documents\\repo\\Personali\\small-beats-large\\data\\sources\\faq\\candidates.jsonl",
+      "sha256": "9dc62c19a9a0cb1c8afea617b43726a600bfac55ba5b821d2ab9c24d232e2794",
+      "bytes": 271184
+    }
+  ],
+  "extra": {
+    "counts": {
+      "ai_act_service_desk/en": 61,
+      "ai_act_service_desk/it": 59,
+      "navigating_ai_act/en": 27,
+      "navigating_ai_act/it": 27,
+      "ai_literacy_qa/en": 37,
+      "ai_literacy_qa/it": 17,
+      "ai_act_art50_transparency/en": 12,
+      "ai_act_art50_transparency/it": 12,
+      "gpai_qa/en": 14,
+      "gpai_qa/it": 14,
+      "gpai_code_of_practice_qa/en": 7,
+      "gpai_code_of_practice_qa/it": 7,
+      "nis2_faq/en": 12,
+      "nis2_faq/it": 12,
+      "edpb_sme_faq/en": 49,
+      "edpb_sme_faq/it": 49,
+      "dsa_qa/en": 25,
+      "dsa_qa/it": 25,
+      "kids_act/en": 18,
+      "kids_act/it": 18,
+      "roaming_qa/en": 23,
+      "roaming_qa/it": 22
+    }
+  }
+}

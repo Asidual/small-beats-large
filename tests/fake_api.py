@@ -53,9 +53,21 @@ class FakeAPI:
     def __init__(self) -> None:
         self.replies: list[Reply] = []
         self.requests: list[dict] = []
+        self.get_routes: dict[str, Reply] = {}
         api = self
 
         class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):  # noqa: N802
+                api.requests.append({"path": self.path, "json": None})
+                reply = api.get_routes.get(self.path, Reply(status=404, body=b"not found"))
+                self.send_response(reply.status)
+                self.send_header("content-type", reply.content_type)
+                self.send_header("content-length", str(len(reply.body)))
+                for k, v in reply.headers.items():
+                    self.send_header(k, v)
+                self.end_headers()
+                self.wfile.write(reply.body)
+
             def do_POST(self):  # noqa: N802
                 length = int(self.headers.get("content-length", 0))
                 body = self.rfile.read(length)
@@ -73,7 +85,8 @@ class FakeAPI:
                 pass
 
         self.server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-        self.url = f"http://127.0.0.1:{self.server.server_address[1]}/v1"
+        self.root = f"http://127.0.0.1:{self.server.server_address[1]}"
+        self.url = f"{self.root}/v1"
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
 
