@@ -17,12 +17,12 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 2: Python package `sbl`, CLI `uv run sbl --version`, tests and lint (branch `m0-m1-harness`).
 - 2026-12-02 — Task 3: router schema `schema/router.v1.json`, labelling rules in code, `docs/labelling-guide.md`.
 - 2026-12-02 — Task 4: `Item` model, UTF-8-safe JSONL/YAML I/O, stage manifests.
+- 2026-12-02 — Task 5: client for OpenAI-compatible endpoints (streaming timing, retries, quota stop), `configs/endpoints.yaml`, `.env.example`.
 
 ## Next
 
-1. Plan tasks 2–5: scaffold, schema and labelling guide, I/O and manifests, endpoint client.
-2. Task 1 (spike): needs the author's OK for downloads (llama.cpp Vulkan build, small GGUF models).
-3. Task 6–7: collect public Q&A, pre-fill labels → the author starts labelling (~10 h).
+1. Task 1 (spike): needs the author's OK for downloads (llama.cpp Vulkan build, small GGUF models).
+2. Task 6–8: collect public Q&A, pre-fill labels, test set check → the author starts labelling (~10 h).
 
 ## Waiting on the author
 
