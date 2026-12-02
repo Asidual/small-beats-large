@@ -19,7 +19,7 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 4: `Item` model, UTF-8-safe JSONL/YAML I/O, stage manifests.
 - 2026-12-02 — Task 5: client for OpenAI-compatible endpoints (streaming timing, retries, quota stop), `configs/endpoints.yaml`, `.env.example`.
 - 2026-12-02 — Task 6: `sbl sources faq` collected 547 candidate questions (285 distinct questions, 262 with both IT and EN versions; 416 in scope, 131 near-miss out of scope) from 12 Commission/EDPB pages → `data/sources/faq/`; attribution in `data/sources/ATTRIBUTION.md`.
-- 2026-12-02 — Spike (partial): llama.cpp b12921 Vulkan sees ~48 GB of GPU-usable memory; Qwen3.5-2B Q4_K_M ~109 tok/s generation (provisional: GPU shared with another session); schema-constrained JSON works.
+- 2026-12-02 — Spike, inference part (`docs/spike-2026-12.md`): on an idle GPU Qwen3.5-2B Q4_K_M generates 128 tok/s, Qwen3.5-35B-A3B 56 tok/s using ~21.5 GB; schema-constrained JSON works. Training not yet tested.
 - 2026-12-02 — Task 7 (code): `sbl prefill` samples ~210 public questions (one language version
   per translation pair, ~15% near-miss out of scope) and pre-fills labels with a local model;
   author files `data/labelling/author_items.yaml` and `docs/labelling-howto.md`.
