@@ -52,10 +52,14 @@ Last updated: 2026-12-02
   Smoke check with Qwen3.5-35B-A3B as a stand-in generator (50 messages, not a real run, nothing
   saved): 40 kept, 6 in the wrong language (all requested in Italian), 4 with labels other than
   requested; about 2.2 s per message. Italian is the weak point; to tune in milestone 2.
+- 2026-12-02 — Task 11: `sbl dedup` drops synthetic candidates that are near-duplicates of test
+  or dev items (character 5-gram Jaccard ≥ 0.5, or embedding cosine ≥ 0.90 when an embedding
+  endpoint is given) and writes a report with every flagged pair. Thresholds are starting
+  points, to be checked on the pilot. The embedding model is not downloaded yet.
 
 ## Next
 
-1. Tasks 11–14 (near-duplicate check, dev set and few-shot, evaluation runner, metrics).
+1. Tasks 12–14 (dev set and few-shot, evaluation runner, metrics).
 2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
    `sbl testset freeze`, committed with the author's OK.
 3. Real pilot generation (needs the frozen test set and the choice of generator model), then task 15.

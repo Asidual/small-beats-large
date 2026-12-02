@@ -46,3 +46,23 @@ def test_testset_check_cli(tmp_path):
     ok = CliRunner().invoke(app, args)
     assert ok.exit_code == 0
     assert "no problems" in ok.stdout
+
+
+def test_dedup_cli(tmp_path):
+    from sbl.data import Item, write_jsonl
+    from sbl.schema import RouterOutput
+
+    gold = RouterOutput(intent="qa", acts=["gdpr"], complexity="simple", search_query="q")
+    text = "Il mio comune usa un algoritmo per assegnare i posti negli asili nido"
+
+    def item(i, t):
+        return Item(id=i, text=t, lang="it", origin="synthetic", source="s", gold=gold)
+
+    write_jsonl(tmp_path / "ref.jsonl", [item("t-1", text)])
+    write_jsonl(tmp_path / "c.jsonl", [item("s-1", text), item("s-2", "NIS2 e incidenti?")])
+    args = ["dedup", "--cands", str(tmp_path / "c.jsonl"), "--out", str(tmp_path / "o.jsonl")]
+    args += ["--refs", str(tmp_path / "ref.jsonl")]
+    result = CliRunner().invoke(app, args)
+    assert result.exit_code == 0, result.stdout
+    assert "flagged=1" in result.stdout and "kept=1" in result.stdout
+    assert "embedding check skipped" in result.stdout

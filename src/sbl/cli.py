@@ -231,3 +231,40 @@ def generate_pilot(
     items = read_jsonl(out, Item)
     typer.echo(f"{len(items)} items in {out.relative_to(REPO_ROOT).as_posix()}")
     typer.echo(f"intents {dict(Counter(it.gold.intent for it in items))}")
+
+
+@app.command("dedup")
+def dedup_cmd(
+    cands: str = typer.Option(..., help="Candidate items (JSONL), e.g. a generation output."),
+    out: str = typer.Option(..., help="Where to write the kept items (JSONL)."),
+    refs: list[str] = typer.Option(  # noqa: B008
+        None, help="Reference files. Default: the test set and the public dev set."
+    ),
+    embed_endpoint: str = typer.Option(
+        None, help="Embedding endpoint; n-gram check only if unset."
+    ),
+    jaccard: float = typer.Option(0.5, help="Character 5-gram Jaccard threshold."),
+    cosine: float = typer.Option(0.90, help="Embedding cosine threshold."),
+) -> None:
+    """Drop candidates that are near-duplicates of test or dev items."""
+    from pathlib import Path
+
+    from sbl.dedup import run
+    from sbl.llm import load_endpoints
+    from sbl.paths import REPO_ROOT
+
+    ref_paths = (
+        [Path(r) for r in refs]
+        if refs
+        else [
+            REPO_ROOT / "data" / "testset" / "test.v1.jsonl",
+            REPO_ROOT / "data" / "devset" / "dev_public.v1.jsonl",
+        ]
+    )
+    ep = None
+    if embed_endpoint:
+        ep = load_endpoints(REPO_ROOT / "configs" / "endpoints.yaml")[embed_endpoint]
+    report = run(Path(cands), ref_paths, Path(out), ep, jaccard, cosine)
+    typer.echo(" ".join(f"{k}={v}" for k, v in report["counts"].items()))
+    if ep is None:
+        typer.echo("note: embedding check skipped (no --embed-endpoint); paraphrases not caught")
