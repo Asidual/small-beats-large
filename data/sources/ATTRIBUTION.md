@@ -38,7 +38,7 @@ stated separately in any dataset card that includes these items.
 
 ## Legal texts (`data/sources/legal/provisions.jsonl`)
 
-Articles only (no recitals or annexes), used to anchor synthetic generation; never test items.
+Articles and annexes (no recitals, no correlation tables), used to anchor synthetic generation; never test items.
 
 | Act | Source | Reuse terms |
 |---|---|---|

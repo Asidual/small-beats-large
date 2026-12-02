@@ -52,9 +52,31 @@ def _clean(text: str) -> str:
 
 
 def parse_eurlex(xhtml: str, act: Act, lang: Lang, url: str) -> list[Provision]:
-    """One Provision per article (`div#art_N`); recitals and annexes are left out."""
+    """One Provision per article (`div#art_N`) and per annex (`div#anx_III` → `annex_iii`).
+
+    Recitals are left out, and so are correlation tables (they map old to new article numbers).
+    """
     soup = BeautifulSoup(xhtml, "lxml")
     out = []
+    for div in soup.find_all("div", id=re.compile(r"^anx_[IVXLC]+$")):
+        heads = div.find_all("p", class_="oj-doc-ti", limit=2)
+        title = _clean(heads[1].get_text(" ")) if len(heads) > 1 else ""
+        if re.search(r"correlation table|tavola di concordanza", title, re.IGNORECASE):
+            continue
+        for tag in heads:
+            tag.decompose()
+        paragraphs = [_clean(p.get_text(" ")) for p in div.find_all("p")]
+        out.append(
+            Provision(
+                act=act,
+                ref="annex_" + div["id"].removeprefix("anx_").lower(),
+                lang=lang,
+                title=title,
+                text="\n".join(p for p in paragraphs if p),
+                source_url=url,
+            )
+        )
+    annexes, out = out, []
     for div in soup.find_all("div", id=re.compile(r"^art_\d+$")):
         title_div = div.find("div", class_="eli-title")
         title = _clean(title_div.get_text(" ")) if title_div else ""
@@ -67,7 +89,7 @@ def parse_eurlex(xhtml: str, act: Act, lang: Lang, url: str) -> list[Provision]:
         out.append(
             Provision(act=act, ref=div["id"], lang=lang, title=title, text=text, source_url=url)
         )
-    return out
+    return out + annexes
 
 
 def normattiva_article_links(act_page: str) -> list[str]:

@@ -17,6 +17,7 @@ Paths are relative to `SBL_HOME` (default `E:\sbl`) unless they start with the r
 | Name | Exact file / quantization | Source URL (with revision) | Size | Licence | Local path | Used for | Downloaded on |
 |---|---|---|---|---|---|---|---|
 | Qwen3.5-2B (GGUF) | `Qwen3.5-2B-Q4_K_M.gguf`, sha256 `aaf42c8b…699223` | https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf | 1.28 GB | Apache-2.0 | `models/Qwen3.5-2B-Q4_K_M.gguf` | Small model, configuration 3 (spike first) | 2026-12-02 |
+| Qwen3.5-35B-A3B (GGUF) | `Qwen3.5-35B-A3B-Q4_K_M.gguf`, sha256 `3b46d106…494375` | https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF/resolve/bc014a17be43adabd7066b7a86075ff935c6a4e2/Qwen3.5-35B-A3B-Q4_K_M.gguf | 22.0 GB | Apache-2.0 | `models/Qwen3.5-35B-A3B-Q4_K_M.gguf` | Pre-fill of public labels (not a compared configuration); memory check in the spike | 2026-12-02 |
 
 ## Datasets and source snapshots
 

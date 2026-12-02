@@ -31,8 +31,8 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 9: freeze guard (`sbl testset freeze` writes `data/testset/FROZEN` once;
   generation, training and the final run stop unless the frozen files are unchanged and
   committed; `build` refuses to overwrite a frozen set) and canary `data/testset/CANARY`.
-- 2026-12-02 — Task 10 (part 1): `sbl sources legal` → 544 articles in
-  `data/sources/legal/provisions.jsonl` (AI Act 113, GDPR 99, NIS2 46, each EN + IT; Law 132/2025
+- 2026-12-02 — Task 10 (part 1): `sbl sources legal` → 574 provisions in
+  `data/sources/legal/provisions.jsonl` (AI Act 113 articles + 13 annexes, GDPR 99, NIS2 46 + 2 annexes, each EN + IT; Law 132/2025
   28 articles, text in force). EUR-Lex serves a bot challenge to scripts, so EU acts come from the
   Publications Office (Cellar); the fetcher now refuses to cache challenge pages.
 

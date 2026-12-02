@@ -11,7 +11,7 @@ def read(name: str) -> str:
 
 def test_parse_eurlex_articles():
     provs = parse_eurlex(read("ai_act_en_art26_27.html"), "ai_act", "en", "https://x")
-    assert [p.ref for p in provs] == ["art_26", "art_27"]  # recitals left out
+    assert [p.ref for p in provs] == ["art_26", "art_27", "annex_iii"]  # recitals left out
     art26 = provs[0]
     assert art26.act == "ai_act" and art26.lang == "en"
     assert art26.title == "Obligations of deployers of high-risk AI systems"
@@ -43,3 +43,19 @@ def test_parse_normattiva():
 
 def test_parse_normattiva_not_an_article():
     assert parse_normattiva_article("<html><body>Errore</body></html>", "u") is None
+
+
+def test_parse_eurlex_annex():
+    provs = parse_eurlex(read("ai_act_en_art26_27.html"), "ai_act", "en", "https://x")
+    annex = provs[-1]
+    assert annex.ref == "annex_iii"
+    assert annex.title == "High-risk AI systems referred to in Article 6(2)"
+    assert "Employment, workers" in annex.text
+
+
+def test_parse_eurlex_skips_correlation_tables():
+    page = (
+        '<div id="anx_III"><p class="oj-doc-ti">ANNEX III</p>'
+        '<p class="oj-doc-ti">CORRELATION TABLE</p><p>x</p></div>'
+    )
+    assert parse_eurlex(page, "nis2", "en", "u") == []
