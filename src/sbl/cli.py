@@ -53,6 +53,33 @@ def sources_faq() -> None:
     typer.echo(f"total {len(cands)}")
 
 
+@sources_app.command("legal")
+def sources_legal() -> None:
+    """Collect the articles of the four acts into data/sources/legal/provisions.jsonl."""
+    from collections import Counter
+
+    from sbl.data import write_jsonl
+    from sbl.manifest import write_manifest
+    from sbl.paths import REPO_ROOT, sbl_home
+    from sbl.sources.legal import collect
+
+    provs = collect(sbl_home() / "raw" / "legal")
+    out_dir = REPO_ROOT / "data" / "sources" / "legal"
+    out = out_dir / "provisions.jsonl"
+    write_jsonl(out, provs)
+    counts = Counter((p.act, p.lang) for p in provs)
+    write_manifest(
+        out_dir,
+        "sources-legal",
+        [],
+        [out],
+        {"counts": {f"{a}/{lang}": n for (a, lang), n in counts.items()}},
+    )
+    for (act, lang), n in sorted(counts.items()):
+        typer.echo(f"{act:10s} {lang}  {n}")
+    typer.echo(f"total {len(provs)}")
+
+
 @app.command("prefill")
 def prefill_cmd(
     endpoint: str = typer.Option(..., help="Endpoint name from configs/endpoints.yaml."),

@@ -139,3 +139,28 @@ def test_collect_pairs_translations(monkeypatch, tmp_path):
     en = by_q["Who is responsible, and who is this aimed at?"]
     it = by_q["Chi è responsabile e a chi è rivolto?"]
     assert en.pair_key == it.pair_key == "ai_act_service_desk:0:1"
+
+
+def test_fetch_refuses_bot_challenge(fake_api, tmp_path):
+    fake_api.get_routes = {
+        "/robots.txt": Reply(body=b"", content_type="text/plain"),
+        "/act": Reply(status=202, body=b"", headers={"x-amzn-waf-action": "challenge"}),
+        "/empty": Reply(status=200, body=b"", content_type="text/html"),
+    }
+    for path in ("/act", "/empty"):
+        with pytest.raises(fetch.NotAPage):
+            fetch.get(f"{fake_api.root}{path}", tmp_path, min_interval_s=0)
+    assert not list(tmp_path.iterdir())
+
+
+def test_fetch_sends_headers_and_caches_per_header(fake_api, tmp_path):
+    fake_api.get_routes = {
+        "/robots.txt": Reply(body=b"", content_type="text/plain"),
+        "/doc": Reply(body=b"<p>x</p>", content_type="text/html"),
+    }
+    url = f"{fake_api.root}/doc"
+    fetch.get(url, tmp_path, min_interval_s=0, headers={"Accept-Language": "ita"})
+    assert fake_api.requests[-1]["headers"]["Accept-Language"] == "ita"
+    fetch.get(url, tmp_path, min_interval_s=0, headers={"Accept-Language": "eng"})
+    assert fake_api.requests[-1]["headers"]["Accept-Language"] == "eng"
+    assert len(list(tmp_path.iterdir())) == 2

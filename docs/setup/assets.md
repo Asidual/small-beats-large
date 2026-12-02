@@ -23,6 +23,7 @@ Paths are relative to `SBL_HOME` (default `E:\sbl`) unless they start with the r
 | Name | Source URL | Retrieved on | Licence / reuse terms | Local path | Used for |
 |---|---|---|---|---|---|
 | FAQ pages (12 sources, IT + EN) | listed in `data/sources/ATTRIBUTION.md` | 2026-12-02 | Commission CC BY 4.0; EDPB reuse notice | raw HTML cache `raw/faq/`; questions in repo `data/sources/faq/candidates.jsonl` | Test and dev set candidates (`uv run sbl sources faq`) |
+| Legal texts: AI Act, GDPR, NIS2 (EN + IT XHTML, 6 files, 5.6 MB) and Law 132/2025 (Normattiva, act page + 33 article pages incl. earlier versions of amended articles, ~0.2 MB) | https://publications.europa.eu/resource/celex/{32024R1689,32016R0679,32022L2555} (Accept: application/xhtml+xml; Accept-Language: eng/ita); https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132 | 2026-12-02 | EU: reuse with acknowledgement (Decision 2011/833/EU); IT law: official act, no copyright | raw cache `raw/legal/`; articles in repo `data/sources/legal/provisions.jsonl` | Anchors for synthetic generation (`uv run sbl sources legal`) |
 
 ## Accounts and API keys (names only, never values)
 

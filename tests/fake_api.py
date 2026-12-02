@@ -58,7 +58,9 @@ class FakeAPI:
 
         class Handler(BaseHTTPRequestHandler):
             def do_GET(self):  # noqa: N802
-                api.requests.append({"path": self.path, "json": None})
+                api.requests.append(
+                    {"path": self.path, "json": None, "headers": dict(self.headers)}
+                )
                 reply = api.get_routes.get(self.path, Reply(status=404, body=b"not found"))
                 self.send_response(reply.status)
                 self.send_header("content-type", reply.content_type)

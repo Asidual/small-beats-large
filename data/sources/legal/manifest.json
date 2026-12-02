@@ -1,0 +1,26 @@
+{
+  "stage": "sources-legal",
+  "timestamp_utc": "2026-12-02T13:58:48+00:00",
+  "git_commit": "217ab65b2db4fbbed72c93403120fd769c00424d",
+  "git_dirty": true,
+  "python": "3.12.14",
+  "inputs": [],
+  "outputs": [
+    {
+      "path": "data/sources/legal/provisions.jsonl",
+      "sha256": "8bb851bc28b05b596ccad693cef0dacfb3bee306644c9f87fcd43a7dc1218bed",
+      "bytes": 1388464
+    }
+  ],
+  "extra": {
+    "counts": {
+      "ai_act/en": 113,
+      "ai_act/it": 113,
+      "gdpr/en": 99,
+      "gdpr/it": 99,
+      "nis2/en": 46,
+      "nis2/it": 46,
+      "it_ai_law/it": 28
+    }
+  }
+}
