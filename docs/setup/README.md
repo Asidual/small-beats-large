@@ -29,5 +29,23 @@ Other machines work; latency and memory numbers will differ.
 4. Copy `.env.example` to `.env` and fill the API keys listed in `assets.md` (free tiers only).
 5. Download the tools and models listed in `assets.md` into the listed paths.
 
-Steps for llama.cpp, local training and each pipeline stage are added here as the plan's tasks
-land.
+Steps for llama.cpp and each pipeline stage are added here as the plan's tasks land.
+
+## Local training environment (Windows + AMD GPU)
+
+Training runs in a separate environment, `.sbl/venv-train/`, because the PyTorch ROCm wheels
+are Windows-specific and large; the project's own `uv` environment stays portable.
+
+1. Download the four ROCm files listed in `assets.md` (PyTorch for Windows + ROCm) into
+   `.sbl/downloads/rocm-7.2.1/`, with the exact file names shown there (note the `+` in the
+   torch file name).
+2. `uv venv --python 3.12 .sbl/venv-train`
+3. `uv pip install --python .sbl/venv-train/Scripts/python.exe -r configs/train-env-windows-rocm.txt`
+4. Download the Qwen3.5-2B Hugging Face files listed in `assets.md` into
+   `.sbl/models/hf/Qwen3.5-2B/`.
+5. Check: `.sbl/venv-train/Scripts/python.exe -I scripts/spike_train_lora.py --model .sbl/models/hf/Qwen3.5-2B`
+   should end with a loss near zero and a JSON report.
+
+Training scripts set `USE_HUB_KERNELS=NO` and `HF_HUB_OFFLINE=1`: otherwise `transformers`
+downloads compiled kernels from the Hugging Face Hub on its own (they need `triton`, which this
+platform lacks, and the download is not announced).

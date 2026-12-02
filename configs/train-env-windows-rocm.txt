@@ -1,0 +1,13 @@
+# Training environment for Windows + AMD ROCm (reference machine, see docs/setup/README.md).
+# Separate from the project's uv environment: these wheels are Windows/ROCm-specific (~2 GB).
+# Install with:
+#   uv venv --python 3.12 .sbl/venv-train
+#   uv pip install --python .sbl/venv-train/Scripts/python.exe -r configs/train-env-windows-rocm.txt
+# The four ROCm files are downloaded first into .sbl/downloads/rocm-7.2.1/ (docs/setup/assets.md).
+.sbl/downloads/rocm-7.2.1/rocm-7.2.1.tar.gz
+.sbl/downloads/rocm-7.2.1/rocm_sdk_core-7.2.1-py3-none-win_amd64.whl
+.sbl/downloads/rocm-7.2.1/rocm_sdk_libraries_custom-7.2.1-py3-none-win_amd64.whl
+.sbl/downloads/rocm-7.2.1/torch-2.9.1+rocm7.2.1-cp312-cp312-win_amd64.whl
+transformers==5.25.0
+peft==0.22.0
+accelerate==1.16.0

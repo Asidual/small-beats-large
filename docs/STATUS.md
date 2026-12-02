@@ -19,7 +19,12 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 4: `Item` model, UTF-8-safe JSONL/YAML I/O, stage manifests.
 - 2026-12-02 — Task 5: client for OpenAI-compatible endpoints (streaming timing, retries, quota stop), `configs/endpoints.yaml`, `.env.example`.
 - 2026-12-02 — Task 6: `sbl sources faq` collected 547 candidate questions (285 distinct questions, 262 with both IT and EN versions; 416 in scope, 131 near-miss out of scope) from 12 Commission/EDPB pages → `data/sources/faq/`; attribution in `data/sources/ATTRIBUTION.md`.
-- 2026-12-02 — Spike, inference part (`docs/spike-2026-12.md`): on an idle GPU Qwen3.5-2B Q4_K_M generates 128 tok/s, Qwen3.5-35B-A3B 56 tok/s using ~21.5 GB; schema-constrained JSON works. Training not yet tested.
+- 2026-12-02 — Spike, inference part (`docs/spike-2026-12.md`): on an idle GPU Qwen3.5-2B Q4_K_M generates 128 tok/s, Qwen3.5-35B-A3B 56 tok/s using ~21.5 GB; schema-constrained JSON works.
+- 2026-12-02 — Spike, training part: LoRA on Qwen3.5-2B trains on the local GPU (AMD Windows
+  PyTorch ROCm 7.2.1): 0.65 s per step, 443 tok/s, 5.4 GB peak, loss 2.07 → 0.0003 on 32 toy
+  examples (shows it trains, not that it generalises). Task 1 done.
+- 2026-12-02 — All large local files moved from `E:\sbl` to `.sbl/` inside the repository
+  (git-ignored), at the author's request.
 - 2026-12-02 — Task 7 (code): `sbl prefill` samples ~210 public questions (one language version
   per translation pair, ~15% near-miss out of scope) and pre-fills labels with a local model;
   author files `data/labelling/author_items.yaml` and `docs/labelling-howto.md`.
@@ -42,11 +47,10 @@ Last updated: 2026-12-02
 
 ## Next
 
-1. Finish the spike (Task 1): 35B memory check once the download ends, 2B benchmark on an idle
-   GPU, training feasibility on this machine (needs the author's OK for the PyTorch download).
+1. Task 10 part 2 (generation code; the real run needs the frozen test set and a generator model).
 2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
    `sbl testset freeze`, committed with the author's OK.
-3. Tasks 10–15 (generation needs the frozen, committed test set).
+3. Tasks 11–15.
 
 ## Waiting on the author
 
