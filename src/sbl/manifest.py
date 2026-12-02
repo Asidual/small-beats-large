@@ -7,7 +7,7 @@ import subprocess
 from datetime import UTC, datetime
 from pathlib import Path
 
-from sbl.paths import REPO_ROOT
+from sbl.paths import REPO_ROOT, sbl_home
 
 
 def sha256_file(path: Path) -> str:
@@ -28,8 +28,25 @@ def _git(*args: str) -> str | None:
     return result.stdout.strip()
 
 
+def portable_path(path: Path) -> str:
+    """A path that means the same on any machine: repo-relative, `$SBL_HOME/...`, or the name.
+
+    Absolute paths would carry the local user name and break when the repository moves.
+    """
+    path = path.resolve()
+    for root, prefix in ((REPO_ROOT, ""), (sbl_home().resolve(), "$SBL_HOME/")):
+        try:
+            return prefix + path.relative_to(root.resolve()).as_posix()
+        except ValueError:
+            continue
+    return path.name
+
+
 def _describe(paths: list[Path]) -> list[dict]:
-    return [{"path": str(p), "sha256": sha256_file(p), "bytes": p.stat().st_size} for p in paths]
+    return [
+        {"path": portable_path(p), "sha256": sha256_file(p), "bytes": p.stat().st_size}
+        for p in paths
+    ]
 
 
 def write_manifest(

@@ -7,7 +7,7 @@
   "inputs": [],
   "outputs": [
     {
-      "path": "C:\\Users\\alaudisa\\Documents\\repo\\Personali\\small-beats-large\\data\\sources\\faq\\candidates.jsonl",
+      "path": "data/sources/faq/candidates.jsonl",
       "sha256": "9dc62c19a9a0cb1c8afea617b43726a600bfac55ba5b821d2ab9c24d232e2794",
       "bytes": 271184
     }
