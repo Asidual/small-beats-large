@@ -1,0 +1,41 @@
+# Test-set messages written by the author (target ~130). See docs/labelling-howto.md.
+# One entry per message. Ids: a-001, a-002, ... Keep them unique and never reuse a deleted id.
+# Fields: text, lang (it|en), intent (qa|assessment|out_of_scope), acts (list of ai_act, gdpr,
+# nis2, it_ai_law), complexity (simple|multi_hop), search_query, contested, relevant_provisions,
+# notes. Rules: docs/labelling-guide.md. Check any time with: uv run sbl testset check
+#
+# Examples (commented out; they are not test items):
+#
+# - id: a-000
+#   text: "ciao, uso chatgpt per filtrare i cv dei candidati, che obblighi ho??"
+#   lang: it
+#   intent: assessment
+#   acts: [ai_act, gdpr, it_ai_law]
+#   complexity: multi_hop
+#   search_query: "sistema di IA selezione del personale filtraggio candidature alto rischio deployer obblighi dati personali"
+#   contested: false
+#   relevant_provisions: []
+#   notes: ""
+#
+# - id: a-000b
+#   text: "Does NIS2 apply to a 30-person managed IT services company?"
+#   lang: en
+#   intent: qa
+#   acts: [nis2]
+#   complexity: multi_hop
+#   search_query: "NIS2 scope managed service provider size threshold medium-sized enterprise"
+#   contested: false
+#   relevant_provisions: []
+#   notes: ""
+#
+# - id: a-000c
+#   text: "Quali sono le aliquote IVA per i servizi digitali?"
+#   lang: it
+#   intent: out_of_scope
+#   acts: []
+#   complexity: simple
+#   search_query: ""
+#   contested: false
+#   relevant_provisions: []
+#   notes: ""
+[]

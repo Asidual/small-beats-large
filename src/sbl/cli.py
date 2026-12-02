@@ -51,3 +51,39 @@ def sources_faq() -> None:
     for (source, lang), n in sorted(counts.items()):
         typer.echo(f"{source:28s} {lang}  {n}")
     typer.echo(f"total {len(cands)}")
+
+
+@app.command("prefill")
+def prefill_cmd(
+    endpoint: str = typer.Option(..., help="Endpoint name from configs/endpoints.yaml."),
+    sample: int = typer.Option(210, help="Number of questions (test + dev public items)."),
+    seed: int = typer.Option(13),
+) -> None:
+    """Pre-fill labels for a sample of public questions → data/labelling/public_review.yaml."""
+    from collections import Counter
+
+    from sbl.data import read_jsonl
+    from sbl.llm import load_endpoints
+    from sbl.manifest import write_manifest
+    from sbl.paths import REPO_ROOT
+    from sbl.prefill import prefill, sample_candidates, write_review_file
+    from sbl.sources.faq import FaqCandidate
+
+    cand_path = REPO_ROOT / "data" / "sources" / "faq" / "candidates.jsonl"
+    out = REPO_ROOT / "data" / "labelling" / "public_review.yaml"
+    if out.exists():
+        raise typer.BadParameter(f"{out} already exists; it may hold your labels. Move it first.")
+    ep = load_endpoints(REPO_ROOT / "configs" / "endpoints.yaml")[endpoint]
+    guide = (REPO_ROOT / "docs" / "labelling-guide.md").read_text(encoding="utf-8")
+    picked = sample_candidates(read_jsonl(cand_path, FaqCandidate), sample, seed)
+    rows = prefill(picked, ep, guide)
+    write_review_file(out, rows)
+    failed = sum(1 for r in rows if r["intent"] is None)
+    write_manifest(
+        out.parent,
+        "prefill",
+        [cand_path],
+        [out],
+        {"endpoint": ep.model_dump(mode="json"), "sample": sample, "seed": seed, "failed": failed},
+    )
+    typer.echo(f"{len(rows)} rows, {failed} failed; languages {Counter(r['lang'] for r in rows)}")
