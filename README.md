@@ -2,7 +2,7 @@
 
 Can a fine-tuned 1–2B model beat a larger general model on a narrow task, at a fraction of the latency, memory and cost? This repository will answer that with a public, reproducible distillation pipeline and an honest comparison.
 
-> **Status: planning (December 2026).** No code or results yet. This README is the plan.
+> **Status: building (December 2026).** No results yet. Design: [docs/superpowers/specs/2026-12-02-small-beats-large-router-design.md](docs/superpowers/specs/2026-12-02-small-beats-large-router-design.md) · progress: [docs/STATUS.md](docs/STATUS.md).
 
 ## Planned pipeline
 
@@ -27,4 +27,4 @@ The write-up states two things separately: how much of the gain comes from choos
 
 ## Task
 
-To be chosen in the design phase. The candidate is structured classification or extraction on EU regulatory text, so the resulting model can serve as the local "cheap tier" router of [ai-act-navigator](https://github.com/Asidual/ai-act-navigator).
+A query router for [ai-act-navigator](https://github.com/Asidual/ai-act-navigator): given a user message about the AI Act, GDPR, NIS2 or the Italian AI law (Italian or English), output the intent, the acts involved, whether it needs the cheap or the strong tier, and a rewritten search query. Details in the design document.
