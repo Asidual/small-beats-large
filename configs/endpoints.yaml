@@ -1,0 +1,50 @@
+# OpenAI-compatible endpoints. Local entries are llama-server instances (one model per port);
+# the model file each one serves is recorded in docs/setup/assets.md once downloaded.
+# API keys are read from the environment variable named in api_key_env (see .env.example);
+# never put a key in this file. Prices are filled from the provider's page, with the date read.
+endpoints:
+  - name: local-small
+    base_url: http://127.0.0.1:8081/v1
+    model: small
+    api_key_env: null
+    supports_json_schema: true
+    local: true
+  - name: local-large
+    base_url: http://127.0.0.1:8082/v1
+    model: large
+    api_key_env: null
+    supports_json_schema: true
+    local: true
+  - name: local-prefill
+    base_url: http://127.0.0.1:8083/v1
+    model: prefill
+    api_key_env: null
+    supports_json_schema: true
+    local: true
+  - name: local-generator
+    base_url: http://127.0.0.1:8084/v1
+    model: generator
+    api_key_env: null
+    supports_json_schema: true
+    local: true
+  - name: local-judge
+    base_url: http://127.0.0.1:8085/v1
+    model: judge
+    api_key_env: null
+    supports_json_schema: true
+    local: true
+  - name: local-embed
+    base_url: http://127.0.0.1:8086/v1
+    model: embed
+    api_key_env: null
+    supports_json_schema: false
+    local: true
+  # Free-tier frontier model for configuration 1 (spec section 7). Provider, model id and the
+  # list price are confirmed in task 15 before first use; free-tier rate limits apply.
+  - name: frontier-free
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    model: to-be-confirmed
+    api_key_env: GEMINI_API_KEY
+    supports_json_schema: true
+    local: false
+    min_interval_s: 4.0
