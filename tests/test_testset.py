@@ -146,3 +146,13 @@ def test_build_is_deterministic(tmp_path):
     one = (tmp_path / "d1" / "devset" / "dev_public.v1.jsonl").read_bytes()
     two = (tmp_path / "d2" / "devset" / "dev_public.v1.jsonl").read_bytes()
     assert one == two
+
+
+def test_build_refuses_when_frozen(tmp_path):
+    p, a = files(tmp_path, balanced_public(50), [])
+    build(p, a, tmp_path / "data", dev_public_n=10)
+    (tmp_path / "data" / "testset" / "FROZEN").write_text("x\n", encoding="utf-8")
+    before = (tmp_path / "data" / "testset" / "test.v1.jsonl").read_bytes()
+    with pytest.raises(BuildError, match="frozen"):
+        build(p, a, tmp_path / "data", dev_public_n=12)
+    assert (tmp_path / "data" / "testset" / "test.v1.jsonl").read_bytes() == before

@@ -194,6 +194,8 @@ def build(
     public_yaml: Path, author_yaml: Path, out_dir: Path, dev_public_n: int = 40, seed: int = 13
 ) -> dict:
     """Write the test set, the public dev set and the cell report; raise BuildError on problems."""
+    if (out_dir / TEST_FILE).with_name("FROZEN").exists():
+        raise BuildError([f"{out_dir / TEST_FILE.parent} is frozen; a new version needs new files"])
     items, problems, skipped = _collect(public_yaml, author_yaml)
     eligible = [it for it in items if it.origin == "public_qa" and not it.contested]
     if not problems and len(eligible) < dev_public_n:

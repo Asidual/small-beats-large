@@ -151,3 +151,14 @@ def testset_build(
         raise typer.Exit(1) from None
     for k, v in report.items():
         typer.echo(f"{k}: {v}")
+
+
+@testset_app.command("freeze")
+def testset_freeze() -> None:
+    """Record the hashes of the test set and public dev set in data/testset/FROZEN (once)."""
+    from sbl.freeze import freeze
+    from sbl.paths import REPO_ROOT
+
+    digest = freeze(REPO_ROOT / "data" / "testset")
+    typer.echo(f"frozen: {digest}")
+    typer.echo("Commit data/testset and data/devset now; later stages check the commit.")

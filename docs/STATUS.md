@@ -28,6 +28,9 @@ Last updated: 2026-12-02
 - 2026-12-02 — Task 8: `sbl testset check` (every problem with item id and rule) and
   `sbl testset build` (test set, 40-item stratified public dev set, `cells.md`, manifests;
   contested items never in dev; translation pairs never split).
+- 2026-12-02 — Task 9: freeze guard (`sbl testset freeze` writes `data/testset/FROZEN` once;
+  generation, training and the final run stop unless the frozen files are unchanged and
+  committed; `build` refuses to overwrite a frozen set) and canary `data/testset/CANARY`.
 
 ## Next
 
@@ -35,7 +38,7 @@ Last updated: 2026-12-02
    GPU, training feasibility on this machine (needs the author's OK for the PyTorch download).
 2. Real `sbl prefill` run → hand `public_review.yaml` and `author_items.yaml` to the author
    (~10 h of labelling, see `docs/labelling-howto.md`).
-3. Task 9 (freeze guard), then tasks 10–15.
+3. Tasks 10–15 (generation needs the frozen, committed test set).
 
 ## Waiting on the author
 
