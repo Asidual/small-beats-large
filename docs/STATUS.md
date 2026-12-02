@@ -44,13 +44,21 @@ Last updated: 2026-12-02
   `data/sources/legal/provisions.jsonl` (AI Act 113 articles + 13 annexes, GDPR 99, NIS2 46 + 2 annexes, each EN + IT; Law 132/2025
   28 articles, text in force). EUR-Lex serves a bot challenge to scripts, so EU acts come from the
   Publications Office (Cellar); the fetcher now refuses to cache challenge pages.
+- 2026-12-02 — Task 10 (part 2): `sbl generate pilot` (code and tests). Cells planned in the
+  `TARGET_MIX` proportions; one call writes a batch of messages in one language, each anchored
+  to a provision; a message is kept only if its labels match the cell, follow the rules and its
+  language is right. Refuses to run unless the test set is frozen and committed, and refuses any
+  prompt containing a test or dev text. Prompt: `prompts/generate.v1.md`.
+  Smoke check with Qwen3.5-35B-A3B as a stand-in generator (50 messages, not a real run, nothing
+  saved): 40 kept, 6 in the wrong language (all requested in Italian), 4 with labels other than
+  requested; about 2.2 s per message. Italian is the weak point; to tune in milestone 2.
 
 ## Next
 
-1. Task 10 part 2 (generation code; the real run needs the frozen test set and a generator model).
+1. Tasks 11–14 (near-duplicate check, dev set and few-shot, evaluation runner, metrics).
 2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
    `sbl testset freeze`, committed with the author's OK.
-3. Tasks 11–15.
+3. Real pilot generation (needs the frozen test set and the choice of generator model), then task 15.
 
 ## Waiting on the author
 

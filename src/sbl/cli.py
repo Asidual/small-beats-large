@@ -195,3 +195,39 @@ def testset_freeze() -> None:
     digest = freeze(REPO_ROOT / "data" / "testset")
     typer.echo(f"frozen: {digest}")
     typer.echo("Commit data/testset and data/devset now; later stages check the commit.")
+
+
+generate_app = typer.Typer(no_args_is_help=True, help="Generate synthetic examples.")
+app.add_typer(generate_app, name="generate")
+
+
+@generate_app.command("pilot")
+def generate_pilot(
+    endpoint: str = typer.Option(..., help="Endpoint name from configs/endpoints.yaml."),
+    n: int = typer.Option(100, help="Number of examples to plan."),
+    per_call: int = typer.Option(10, help="Examples requested per call."),
+    seed: int = typer.Option(13),
+) -> None:
+    """Pilot generation → data/synthetic/pilot/<endpoint>.jsonl (resumes if interrupted)."""
+    from collections import Counter
+
+    from sbl.data import Item, read_jsonl
+    from sbl.freeze import NotFrozen
+    from sbl.generate import generate, plan_cells
+    from sbl.llm import load_endpoints
+    from sbl.paths import REPO_ROOT
+    from sbl.sources.legal import Provision
+
+    ep = load_endpoints(REPO_ROOT / "configs" / "endpoints.yaml")[endpoint]
+    provisions = read_jsonl(
+        REPO_ROOT / "data" / "sources" / "legal" / "provisions.jsonl", Provision
+    )
+    out = REPO_ROOT / "data" / "synthetic" / "pilot" / f"{endpoint}.jsonl"
+    try:
+        generate(ep, plan_cells(n, seed), provisions, out, per_call=per_call)
+    except NotFrozen as e:
+        typer.echo(f"Not generating: {e}")
+        raise typer.Exit(1) from None
+    items = read_jsonl(out, Item)
+    typer.echo(f"{len(items)} items in {out.relative_to(REPO_ROOT).as_posix()}")
+    typer.echo(f"intents {dict(Counter(it.gold.intent for it in items))}")

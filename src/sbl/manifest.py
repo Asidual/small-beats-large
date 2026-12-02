@@ -50,7 +50,12 @@ def _describe(paths: list[Path]) -> list[dict]:
 
 
 def write_manifest(
-    out_dir: Path, stage: str, inputs: list[Path], outputs: list[Path], extra: dict
+    out_dir: Path,
+    stage: str,
+    inputs: list[Path],
+    outputs: list[Path],
+    extra: dict,
+    name: str = "manifest.json",
 ) -> Path:
     status = _git("status", "--porcelain")
     data = {
@@ -64,7 +69,7 @@ def write_manifest(
         "extra": extra,
     }
     out_dir.mkdir(parents=True, exist_ok=True)
-    path = out_dir / "manifest.json"
+    path = out_dir / name
     with path.open("w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
