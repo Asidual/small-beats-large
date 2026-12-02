@@ -14,6 +14,7 @@ Last updated: 2026-12-02
   mixed test set; open-weight generator; zero-cost approach; verdict rule; cut order).
 - 2026-12-02 — Plan for milestones 0–1 written.
 - 2026-12-02 — `CLAUDE.md`, this file, setup guide and asset inventory added.
+- 2026-12-02 — Task 2: Python package `sbl`, CLI `uv run sbl --version`, tests and lint (branch `m0-m1-harness`).
 
 ## Next
 

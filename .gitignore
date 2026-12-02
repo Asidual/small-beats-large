@@ -1,0 +1,8 @@
+.venv/
+runs/
+data/raw/
+.env
+*.gguf
+__pycache__/
+.pytest_cache/
+.ruff_cache/
