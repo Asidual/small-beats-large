@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Asidual/small-beats-large/schema/router.v1.json",
+  "title": "RouterOutput v1",
+  "description": "Routing decision for one user message to the ai-act-navigator assistant.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent", "acts", "complexity", "search_query"],
+  "properties": {
+    "intent": {"type": "string", "enum": ["qa", "assessment", "out_of_scope"]},
+    "acts": {
+      "type": "array",
+      "items": {"type": "string", "enum": ["ai_act", "gdpr", "nis2", "it_ai_law"]},
+      "uniqueItems": true,
+      "maxItems": 4
+    },
+    "complexity": {"type": "string", "enum": ["simple", "multi_hop"]},
+    "search_query": {"type": "string", "maxLength": 400}
+  }
+}
