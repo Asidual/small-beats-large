@@ -22,8 +22,12 @@ Last updated: 2026-12-02
 - 2026-12-02 — Spike (partial): llama.cpp b12921 Vulkan sees ~48 GB of GPU-usable memory; Qwen3.5-2B Q4_K_M ~109 tok/s generation (provisional: GPU shared with another session); schema-constrained JSON works.
 - 2026-12-02 — Task 7 (code): `sbl prefill` samples ~210 public questions (one language version
   per translation pair, ~15% near-miss out of scope) and pre-fills labels with a local model;
-  author files `data/labelling/author_items.yaml` and `docs/labelling-howto.md`. Real run waits
-  for the Qwen3.5-35B-A3B download.
+  author files `data/labelling/author_items.yaml` and `docs/labelling-howto.md`.
+- 2026-12-02 — Task 7 (run): 210 public questions pre-filled with Qwen3.5-35B-A3B Q4_K_M (local,
+  3.5 min, 0 parse failures, 1 row breaking a labelling rule) → `data/labelling/public_review.yaml`.
+  Pre-fill labels: 160 qa, 50 out_of_scope, 0 assessment (public FAQs ask general questions;
+  assessment items come from the author). Languages 116 EN / 94 IT: some Italian FAQ pages keep
+  questions in English. These are unreviewed model labels, not gold labels.
 - 2026-12-02 — Stage manifests now record portable paths (repo-relative or `$SBL_HOME/...`).
 - 2026-12-02 — Task 8: `sbl testset check` (every problem with item id and rule) and
   `sbl testset build` (test set, 40-item stratified public dev set, `cells.md`, manifests;
@@ -40,14 +44,14 @@ Last updated: 2026-12-02
 
 1. Finish the spike (Task 1): 35B memory check once the download ends, 2B benchmark on an idle
    GPU, training feasibility on this machine (needs the author's OK for the PyTorch download).
-2. Real `sbl prefill` run → hand `public_review.yaml` and `author_items.yaml` to the author
-   (~10 h of labelling, see `docs/labelling-howto.md`).
+2. Author labelling (~10 h, see `docs/labelling-howto.md`), then `sbl testset build` and
+   `sbl testset freeze`, committed with the author's OK.
 3. Tasks 10–15 (generation needs the frozen, committed test set).
 
 ## Waiting on the author
 
 - OK for each further download (listed when needed).
-- Labelling, after task 7.
+- Labelling: `data/labelling/public_review.yaml` (210 rows) and `author_items.yaml` (~130).
 - A free-tier API account for the "frontier" row (task 15).
 
 ## Decisions so far

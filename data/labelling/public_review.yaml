@@ -1,0 +1,3692 @@
+- id: kids_act-it-167541cb
+  text: Perché è prevista una consultazione sull'EU KIDS ACT?
+  original_question: Perché è prevista una consultazione sull'EU KIDS ACT?
+  lang: it
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained
+  pair_key: kids_act:0:3
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-en-e174adac
+  text: Can’t children simply lie about their age?
+  original_question: Can’t children simply lie about their age?
+  lang: en
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  pair_key: kids_act:0:7
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-it-5b28c0e6
+  text: Cosa fa il KIDS Act?
+  original_question: Cosa fa il KIDS Act?
+  lang: it
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained
+  pair_key: kids_act:0:0
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-en-8c8089ea
+  text: Will I have to show my ID card to a platform? Is this the end of online anonymity?
+  original_question: Will I have to show my ID card to a platform? Is this the end of online anonymity?
+  lang: en
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  pair_key: kids_act:0:8
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-it-b3ab4dce
+  text: Chi fa rispettare il DSA?
+  original_question: Chi fa rispettare il DSA?
+  lang: it
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:19
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-fae1561e
+  text: How do the roaming rules protect me from increased charges from value added services?
+  original_question: How do the roaming rules protect me from increased charges from value added services?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:17
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-it-63b92f90
+  text: Il Roam Like at Home è automatico o devo fare qualcosa per attivarlo?
+  original_question: Il Roam Like at Home è automatico o devo fare qualcosa per attivarlo?
+  lang: it
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:1
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-en-ca7b3896
+  text: What does the law give parents?
+  original_question: What does the law give parents?
+  lang: en
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  pair_key: kids_act:0:15
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-it-8006c3ed
+  text: Perché propone un diritto dell'UE invece di lasciarlo a ciascuno Stato membro?
+  original_question: Perché propone un diritto dell'UE invece di lasciarlo a ciascuno Stato membro?
+  lang: it
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained
+  pair_key: kids_act:0:2
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-ca59e413
+  text: Can I use Roam Like at Home on ships and planes within the EU?
+  original_question: Can I use Roam Like at Home on ships and planes within the EU?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:18
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-it-07808701
+  text: Ho sentito che dal luglio 2022 è in vigore un nuovo regolamento sul roaming. Cosa cambierà per
+    me?
+  original_question: Ho sentito che dal luglio 2022 è in vigore un nuovo regolamento sul roaming. Cosa
+    cambierà per me?
+  lang: it
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:10
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-df058d6b
+  text: When will RLAH be extended to Albania?
+  original_question: When will RLAH be extended to Albania?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:8
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-it-8b098e48
+  text: Gli adulti dovranno verificare la loro età quando utilizzano questi servizi?
+  original_question: Gli adulti dovranno verificare la loro età quando utilizzano questi servizi?
+  lang: it
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained
+  pair_key: kids_act:0:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: verifica età utenti servizi IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-cacee3e9
+  text: Why should I be aware of calls to value-added services while roaming?
+  original_question: Why should I be aware of calls to value-added services while roaming?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:16
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-it-053cc1c6
+  text: Cosa posso fare se vado all'estero e non posso usare Roam Like at Home e mi viene addebitato un
+    extra?
+  original_question: Cosa posso fare se vado all'estero e non posso usare Roam Like at Home e mi viene
+    addebitato un extra?
+  lang: it
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:9
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-10cdb80d
+  text: How am I informed on how to access emergency services in the visited country?
+  original_question: How am I informed on how to access emergency services in the visited country?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:20
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-it-717b149f
+  text: È davvero vero che non pago nulla in più quando viaggio periodicamente e uso il mio smartphone
+    nell'UE?
+  original_question: È davvero vero che non pago nulla in più quando viaggio periodicamente e uso il mio
+    smartphone nell'UE?
+  lang: it
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:2
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-en-8836787d
+  text: Can the DSA censor platforms/impact of freedom of expression?
+  original_question: Can the DSA censor platforms/impact of freedom of expression?
+  lang: en
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:24
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-it-de94e8e3
+  text: Dove posso leggere la legge sui servizi digitali?
+  original_question: Dove posso leggere la legge sui servizi digitali?
+  lang: it
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:1
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-en-c0341549
+  text: Why is it necessary to regulate digital services on a European level?
+  original_question: Why is it necessary to regulate digital services on a European level?
+  lang: en
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:4
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-it-8c3acf41
+  text: La legge sui servizi digitali sostituirà la direttiva sul commercio elettronico?
+  original_question: La legge sui servizi digitali sostituirà la direttiva sul commercio elettronico?
+  lang: it
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:2
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-7e229134
+  text: I always have 4G or 5G access at home, but when I was travelling, I only had 3G access. Should
+    I have the same mobile network speed abroad?
+  original_question: I always have 4G or 5G access at home, but when I was travelling, I only had 3G access.
+    Should I have the same mobile network speed abroad?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:13
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-3e3ad2db
+  text: Disclaimer
+  original_question: Disclaimer
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:22
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-en-c7459546
+  text: What is a trusted flagger?
+  original_question: What is a trusted flagger?
+  lang: en
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:21
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-it-9b269e66
+  text: Qual è il calendario della legge sui servizi digitali?
+  original_question: Qual è il calendario della legge sui servizi digitali?
+  lang: it
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:9
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-en-5eec7fc8
+  text: The Special Panel's co-chairs recommend reversing the burden of proof, so that services must prove
+    they are safe before they can access children. Does the proposal do that?
+  original_question: The Special Panel's co-chairs recommend reversing the burden of proof, so that services
+    must prove they are safe before they can access children. Does the proposal do that?
+  lang: en
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  pair_key: kids_act:0:16
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: burden of proof safe access children AI Act proposal
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-it-6593178c
+  text: In che modo i bambini sono protetti dall'essere avvicinati da estranei?
+  original_question: In che modo i bambini sono protetti dall'essere avvicinati da estranei?
+  lang: it
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained
+  pair_key: kids_act:0:12
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: kids_act-en-581c0b23
+  text: Is this just a ban on social media for children?
+  original_question: Is this just a ban on social media for children?
+  lang: en
+  source: kids_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained
+  pair_key: kids_act:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: ban on social media for children AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-it-72e64166
+  text: A chi si applica la legge sui servizi digitali?
+  original_question: A chi si applica la legge sui servizi digitali?
+  lang: it
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:6
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: dsa_qa-en-f5df02d2
+  text: What is changing in regard to content moderation?
+  original_question: What is changing in regard to content moderation?
+  lang: en
+  source: dsa_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/digital-services-act-questions-and-answers
+  pair_key: dsa_qa:0:15
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: content moderation AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-it-67805d5a
+  text: Che cos'è il roaming e il roaming come a casa?
+  original_question: Che cos'è il roaming e il roaming come a casa?
+  lang: it
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:0
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: roaming_qa-en-ecc767ab
+  text: What about quality of service while roaming?
+  original_question: What about quality of service while roaming?
+  lang: en
+  source: roaming_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/roaming-questions-answers
+  pair_key: roaming_qa:0:11
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-4088f345
+  text: Cosa si aspetta la Commissione europea dai fornitori nel primo anno, prima che l'applicazione
+    inizi nell'agosto 2026?
+  original_question: Cosa si aspetta la Commissione europea dai fornitori nel primo anno, prima che l'applicazione
+    inizi nell'agosto 2026?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=5
+  pair_key: ai_act_service_desk:5:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: obblighi fornitori AI Act primo anno applicazione agosto 2026
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-6f943a10
+  text: How will the AI Act be enforced?
+  original_question: How will the AI Act be enforced?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:20
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: enforcement AI Act supervision authorities penalties
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-68119cce
+  text: Quali tipi di sistemi sono disciplinati dalla legge sull'IA?
+  original_question: Quali tipi di sistemi sono disciplinati dalla legge sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=1
+  pair_key: ai_act_service_desk:1:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - it_ai_law
+  complexity: simple
+  search_query: tipi di sistemi disciplinati legge sull'IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-f711d534
+  text: How can the AI Act support innovation?
+  original_question: How can the AI Act support innovation?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:25
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Act support innovation regulatory sandbox
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-8e79de06
+  text: Quali sono i prossimi passi?
+  original_question: Quali sono i prossimi passi?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:11
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-d8d3314a
+  text: What distinguishes an AI model from an AI system? Will guidance be issued?
+  original_question: What distinguishes an AI model from an AI system? Will guidance be issued?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: difference between AI model and AI system definition AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-45455adc
+  text: Cosa devo fare in caso di violazione dei dati?
+  original_question: Cosa devo fare in caso di violazione dei dati?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:10
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: notifica violazione dei dati personali autorità di controllo termine 72 ore
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-9d7dee8b
+  text: What are the additional requirements for general-purpose AI models with systemic risk?
+  original_question: What are the additional requirements for general-purpose AI models with systemic
+    risk?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=5
+  pair_key: ai_act_service_desk:5:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: general-purpose AI models systemic risk additional requirements obligations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-6c608334
+  text: Il GDPR si applica anche ai documenti cartacei?
+  original_question: Il GDPR si applica anche ai documenti cartacei?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:16
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: GDPR applicazione documenti cartacei trattamento dati personali
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-d3df828e
+  text: What does article 4 of the AI Act provide?
+  original_question: What does article 4 of the AI Act provide?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: article 4 AI Act provisions
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-20578760
+  text: What should be the minimum content to consider for an AI literacy programme complying with article
+    4 of the AI Act?
+  original_question: What should be the minimum content to consider for an AI literacy programme complying
+    with article 4 of the AI Act?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy programme minimum content requirements Article 4 AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-600f4a64
+  text: What are cookies?
+  original_question: What are cookies?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=2
+  pair_key: edpb_sme_faq:2:8
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-cbaa8c36
+  text: Come posso rispettare i diritti alla protezione dei dati degli individui?
+  original_question: Come posso rispettare i diritti alla protezione dei dati degli individui?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:9
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: diritti protezione dati individui GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-9b56e556
+  text: How are general-purpose AI models being regulated?
+  original_question: How are general-purpose AI models being regulated?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:16
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: general-purpose AI models regulation obligations transparency
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-935b77ff
+  text: How do organisations have to document their actions to comply with article 4 of the AI Act and
+    the best effort provisions in it? Do they need specific certificates?
+  original_question: How do organisations have to document their actions to comply with article 4 of the
+    AI Act and the best effort provisions in it? Do they need specific certificates?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:17
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: documentazione azioni conformità articolo 4 AI Act obblighi di trasparenza certificazioni
+    sistemi di IA a rischio elevato
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-2df7bbf6
+  text: What legal obligations do providers of general-purpose AI models face under the AI Act as of 2
+    August 2025?
+  original_question: What legal obligations do providers of general-purpose AI models face under the AI
+    Act as of 2 August 2025?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=4
+  pair_key: ai_act_service_desk:4:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: legal obligations providers general-purpose AI models AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-14a2c9bd
+  text: Why may clients be a relevant target group for AI literacy?
+  original_question: Why may clients be a relevant target group for AI literacy?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy target group clients AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-bc8353eb
+  text: When must deployers of AI-based emotion recognition or biometric categorisation systems inform
+    natural persons exposed to those systems?
+  original_question: When must deployers of AI-based emotion recognition or biometric categorisation systems
+    inform natural persons exposed to those systems?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: deployers AI-based emotion recognition biometric categorisation systems inform natural
+    persons obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-50efccb9
+  text: La mia impresa/organizzazione deve rispettare il GDPR?
+  original_question: La mia impresa/organizzazione deve rispettare il GDPR?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:2
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: ambito di applicazione GDPR soggetti obbligati
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-88fd5fd8
+  text: How does this regulation address racial and gender bias in AI?
+  original_question: How does this regulation address racial and gender bias in AI?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:11
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: racial gender bias AI regulation prohibited practices
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-2affc0b3
+  text: Quali sono le principali modifiche proposte alla legge sull'IA?
+  original_question: Quali sono le principali modifiche proposte alla legge sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq
+  pair_key: ai_act_service_desk:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: principali modifiche proposte legge sull'IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-en-22b086f0
+  text: Does the Code impose additional obligations beyond the AI Act?
+  original_question: Does the Code impose additional obligations beyond the AI Act?
+  lang: en
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: additional obligations beyond AI Act Code
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-6c95b01a
+  text: Cosa posso fare nel caso in cui il responsabile del trattamento non desideri firmare un contratto
+    con il titolare del trattamento?
+  original_question: Cosa posso fare nel caso in cui il responsabile del trattamento non desideri firmare
+    un contratto con il titolare del trattamento?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: responsabile del trattamento titolare del trattamento contratto articolo 28 GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-ff4ab45f
+  text: Is there effectively an actual obligation to measure the level of the knowledge of employees?
+  original_question: Is there effectively an actual obligation to measure the level of the knowledge of
+    employees?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - it_ai_law
+  complexity: multi_hop
+  search_query: obbligazione formazione dipendenti conoscenza sistemi IA AI Act legge italiana IA 2025
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-7290b494
+  text: A quali modelli di IA si applica la legge sull'IA?
+  original_question: A quali modelli di IA si applica la legge sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: modelli di IA coperti AI Act definizione scope applicazione
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-f75eb806
+  text: Who is a provider of an AI system and what transparency obligations apply to them under Article
+    50 AI Act?
+  original_question: Who is a provider of an AI system and what transparency obligations apply to them
+    under Article 50 AI Act?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq
+  pair_key: ai_act_service_desk:0:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definition of provider AI system transparency obligations Article 50 AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-2ac86dd9
+  text: Quali ulteriori orientamenti e risorse intende pubblicare l'ufficio per l'IA nel prossimo futuro?
+    L'ufficio per l'IA condividerà una rubrica per verificare la conformità all'alfabetizzazione in materia
+    di IA?
+  original_question: Quali ulteriori orientamenti e risorse intende pubblicare l'ufficio per l'IA nel
+    prossimo futuro? L'ufficio per l'IA condividerà una rubrica per verificare la conformità all'alfabetizzazione
+    in materia di IA?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:31
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: ufficio per l'IA orientamenti risorse alfabetizzazione in materia di IA rubrica conformità
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-0ecc4ef6
+  text: Who is a deployer and what transparency obligations apply to them?
+  original_question: Who is a deployer and what transparency obligations apply to them?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: definition of deployer AI Act transparency obligations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-ae735028
+  text: Se un modello di IA per finalità generali è superiore alla soglia di calcolo per tali modelli
+    con rischio sistemico, si ritiene che abbia sempre un rischio sistemico?
+  original_question: Se un modello di IA per finalità generali è superiore alla soglia di calcolo per
+    tali modelli con rischio sistemico, si ritiene che abbia sempre un rischio sistemico?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=4
+  pair_key: ai_act_service_desk:4:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: modello di IA per finalità generali soglia di calcolo rischio sistemico sempre rischio
+    sistemico
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-eb91dcea
+  text: Do data processors also have to respect the GDPR?
+  original_question: Do data processors also have to respect the GDPR?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=2
+  pair_key: edpb_sme_faq:2:3
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: data processor obligations GDPR Article 28
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-67ab29df
+  text: A quali entità o ruoli si applica la legge sull'IA quando si tratta di modelli?
+  original_question: A quali entità o ruoli si applica la legge sull'IA quando si tratta di modelli?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=4
+  pair_key: ai_act_service_desk:4:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: modelli di IA obblighi fornitori sviluppatori AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-b81868ea
+  text: How are AI systems and models regulated?
+  original_question: How are AI systems and models regulated?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: regulation of AI systems and models AI Act obligations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-a11e0b39
+  text: Cos'è il GDPR?
+  original_question: Cos'è il GDPR?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:12
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: definizione GDPR Regolamento (UE) 2016/679
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-8225985e
+  text: Am I required to make my record of processing public?
+  original_question: Am I required to make my record of processing public?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:19
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: record of processing public transparency GDPR Article 30
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-b36ad18b
+  text: Quando condividere queste informazioni?
+  original_question: Quando condividere queste informazioni?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:1
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-6c7b24ba
+  text: What are the entry channels for complaints?
+  original_question: What are the entry channels for complaints?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:0
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-7ad1a138
+  text: Does a company, whose employees are using ChatGPT for, e.g., writing advertisement text or translating
+    text, need to comply with the AI literacy requirement of Article 4 of the AI Act?
+  original_question: Does a company, whose employees are using ChatGPT for, e.g., writing advertisement
+    text or translating text, need to comply with the AI literacy requirement of Article 4 of the AI Act?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:13
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy requirement Article 4 AI Act employees using ChatGPT
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-fa057c92
+  text: How can I obtain valid consent?
+  original_question: How can I obtain valid consent?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=1
+  pair_key: edpb_sme_faq:1:0
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: valid consent requirements GDPR Article 4 7
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-64f6b126
+  text: Quando saranno pubblicati alcuni orientamenti sulla classificazione dei sistemi di IA ad alto
+    rischio?
+  original_question: Quando saranno pubblicati alcuni orientamenti sulla classificazione dei sistemi di
+    IA ad alto rischio?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=2
+  pair_key: ai_act_service_desk:2:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: orientamenti classificazione sistemi di IA ad alto rischio pubblicazione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-a5af8bd0
+  text: Are there simplified compliance paths for SME providers of high-risk AI systems?
+  original_question: Are there simplified compliance paths for SME providers of high-risk AI systems?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=3
+  pair_key: ai_act_service_desk:3:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: SME providers high-risk AI systems simplified compliance paths
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-0e1c1ef7
+  text: Esiste un quadro di competenze specifico per affrontare l'alfabetizzazione in materia di IA, anche
+    per genitori, figli, prestatori di assistenza, studenti e insegnanti?
+  original_question: Esiste un quadro di competenze specifico per affrontare l'alfabetizzazione in materia
+    di IA, anche per genitori, figli, prestatori di assistenza, studenti e insegnanti?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:36
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: alfabetizzazione in materia di IA competenze genitori figli insegnanti studenti quadro
+    di competenze AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-bfdc7d9e
+  text: Can I share a list of individuals’ personal data with my business partners (third parties)?
+  original_question: Can I share a list of individuals’ personal data with my business partners (third
+    parties)?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:17
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: multi_hop
+  search_query: condivisione dati personali con terze parti base giuridica trasferimento dati fornitori
+    servizi
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-it-bcd18337
+  text: Quali sono i modelli di IA per finalità generali con rischio sistemico?
+  original_question: Quali sono i modelli di IA per finalità generali con rischio sistemico?
+  lang: it
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: modelli di IA per finalità generali rischio sistemico AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-7934e143
+  text: How can providers and deployers demonstrate compliance and what are the effects of the Code of
+    Practice on transparency of AI-generated content?
+  original_question: How can providers and deployers demonstrate compliance and what are the effects of
+    the Code of Practice on transparency of AI-generated content?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: providers deployers compliance demonstration Code of Practice transparency AI-generated
+    content
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-4ddcb9f5
+  text: Posso registrare conversazioni telefoniche con i clienti al fine di migliorare la qualità del
+    servizio o ho bisogno del consenso per questo?
+  original_question: Posso registrare conversazioni telefoniche con i clienti al fine di migliorare la
+    qualità del servizio o ho bisogno del consenso per questo?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: registrazione conversazioni telefoniche clienti consenso base giuridica trattamento dati
+    personali
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-b8df8203
+  text: What is the international dimension of the EU's approach?
+  original_question: What is the international dimension of the EU's approach?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:5
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-90df66f7
+  text: Ho bisogno del consenso per poter utilizzare i cookie sul sito web della mia impresa?
+  original_question: Ho bisogno del consenso per poter utilizzare i cookie sul sito web della mia impresa?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:8
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-bab43992
+  text: Do I need to be certified to become a Data Protection Officer (DPO)?
+  original_question: Do I need to be certified to become a Data Protection Officer (DPO)?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=1
+  pair_key: edpb_sme_faq:1:17
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: Data Protection Officer DPO certification requirements GDPR Article 37 38 39
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-83091b5f
+  text: Chi è responsabile e a chi è rivolto?
+  original_question: Chi è responsabile e a chi è rivolto?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq
+  pair_key: ai_act_service_desk:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: responsabile sistema di IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-bdd225f0
+  text: Is emotion recognition prohibited in workplace/education settings or for these purposes (e.g.
+    employee monitoring)?
+  original_question: Is emotion recognition prohibited in workplace/education settings or for these purposes
+    (e.g. employee monitoring)?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=3
+  pair_key: ai_act_service_desk:3:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: emotion recognition prohibited workplace education employee monitoring AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-3f2ac136
+  text: Which target group is in scope of article 4 of the AI Act? Who are 'other persons’?
+  original_question: Which target group is in scope of article 4 of the AI Act? Who are 'other persons’?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: article 4 AI Act target group other persons definition
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-0015205b
+  text: Where do we find further documents and videos on Article 4 of the AI Act?
+  original_question: Where do we find further documents and videos on Article 4 of the AI Act?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: Article 4 AI Act further documents videos guidance
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-8448d5b3
+  text: Quali sono i principi fondamentali del trattamento ai sensi del GDPR?
+  original_question: Quali sono i principi fondamentali del trattamento ai sensi del GDPR?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:5
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: principi fondamentali trattamento dati personali GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-4bb7e43b
+  text: What are the penalties for infringement?
+  original_question: What are the penalties for infringement?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:22
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - gdpr
+  - nis2
+  - it_ai_law
+  complexity: multi_hop
+  search_query: penalties infringement sanctions AI Act GDPR NIS2 Italian AI law
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-a789448e
+  text: In che modo le norme tutelano i diritti fondamentali?
+  original_question: In che modo le norme tutelano i diritti fondamentali?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:14
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - gdpr
+  complexity: multi_hop
+  search_query: tutela diritti fondamentali AI Act GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-76c3d9b3
+  text: What are the obligations for high-risk, transparency-risk, and minimal-risk AI systems?
+  original_question: What are the obligations for high-risk, transparency-risk, and minimal-risk AI systems?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: high-risk AI systems obligations transparency-risk AI systems minimal-risk AI systems
+    obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-e2aa529d
+  text: In che modo il regolamento sull'IA disciplina l'identificazione biometrica?
+  original_question: In che modo il regolamento sull'IA disciplina l'identificazione biometrica?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:13
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: identificazione biometrica divieti pratiche AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-53b685b0
+  text: Is an AI officer necessary similarly as for the GDPR? Can a DPO and AI officer be the same person?
+    Shall an organisation set up an AI governance board?
+  original_question: Is an AI officer necessary similarly as for the GDPR? Can a DPO and AI officer be
+    the same person? Shall an organisation set up an AI governance board?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:18
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: AI officer GDPR DPO same person AI governance board obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-27485dcd
+  text: Perché la Commissione europea propone di modificare la legge sull'IA?
+  original_question: Perché la Commissione europea propone di modificare la legge sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq
+  pair_key: ai_act_service_desk:0:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: Commissione europea modifica legge sull'IA motivazioni
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-f63155ac
+  text: Is real-world testing of High-Risk AI systems safe? What are the safeguards?
+  original_question: Is real-world testing of High-Risk AI systems safe? What are the safeguards?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:10
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: real-world testing high-risk AI system safeguards risk management system lifecycle
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-it-27112c8e
+  text: Quando inizia ad applicarsi l'articolo 50 della legge sull'IA e vi è un periodo di tolleranza?
+  original_question: Quando inizia ad applicarsi l'articolo 50 della legge sull'IA e vi è un periodo di
+    tolleranza?
+  lang: it
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:10
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: articolo 50 legge sull'IA applicazione periodo di tolleranza
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-513184d0
+  text: When should providers assess whether their model will be a general-purpose AI model and/or a general-purpose
+    AI model with systemic risk?
+  original_question: When should providers assess whether their model will be a general-purpose AI model
+    and/or a general-purpose AI model with systemic risk?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=4
+  pair_key: ai_act_service_desk:4:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: general-purpose AI model systemic risk assessment provider obligations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-53a7dfdb
+  text: Are AI literacy training concepts allowed to differentiate between different levels of detail?
+  original_question: Are AI literacy training concepts allowed to differentiate between different levels
+    of detail?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:16
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy training concepts levels of detail AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-f55db653
+  text: Are biometric systems (e.g., facial recognition for bank security) permitted?
+  original_question: Are biometric systems (e.g., facial recognition for bank security) permitted?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=3
+  pair_key: ai_act_service_desk:3:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: biometric systems facial recognition permitted prohibited AI practices AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-a0dcef4f
+  text: Quali sono i compiti del Responsabile della protezione dei dati (RPD)?
+  original_question: Quali sono i compiti del Responsabile della protezione dei dati (RPD)?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:3
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: compiti responsabile protezione dei dati DPO GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-870a2b4d
+  text: What constitutes the human review or editorial control/responsibility required to qualify for
+    an exemption from the labelling obligation?
+  original_question: What constitutes the human review or editorial control/responsibility required to
+    qualify for an exemption from the labelling obligation?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: human review editorial control responsibility exemption labelling obligation AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-e0c0c7ae
+  text: Perché la Commissione ha proposto una nuova direttiva NIS?
+  original_question: Perché la Commissione ha proposto una nuova direttiva NIS?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:0
+  reworded: false
+  intent: qa
+  acts:
+  - nis2
+  complexity: simple
+  search_query: motivi proposta direttiva NIS2 motivazione legislativa
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-3364d9af
+  text: What AI systems are prohibited?
+  original_question: What AI systems are prohibited?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=2
+  pair_key: ai_act_service_desk:2:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: prohibited AI practices AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-5e880dfe
+  text: Per quanto tempo posso conservare i dati personali?
+  original_question: Per quanto tempo posso conservare i dati personali?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:6
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: conservazione dati personali termine principio di limitazione della conservazione articolo
+    5
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-341e4bda
+  text: How are AI agents addressed within the AI Act?
+  original_question: How are AI agents addressed within the AI Act?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq
+  pair_key: ai_act_service_desk:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI agents definition obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-3bd8308d
+  text: Quali sistemi sono vietati a norma dell'articolo 5 della legge sull'IA (ad esempio, punteggio
+    sociale, riconoscimento delle emozioni)?
+  original_question: Quali sistemi sono vietati a norma dell'articolo 5 della legge sull'IA (ad esempio,
+    punteggio sociale, riconoscimento delle emozioni)?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=2
+  pair_key: ai_act_service_desk:2:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: sistemi vietati articolo 5 AI Act punteggio sociale riconoscimento delle emozioni
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-39a6c7a0
+  text: The Commissions’ enforcement powers related to AI Act obligations for providers of the most advanced
+    models enter into application on 2 August 2026. What will change then?
+  original_question: The Commissions’ enforcement powers related to AI Act obligations for providers of
+    the most advanced models enter into application on 2 August 2026. What will change then?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq
+  pair_key: ai_act_service_desk:0:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: enforcement powers Commission AI Act providers most advanced models entry into application
+    2 August 2026
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-79975c24
+  text: Che cosa è un titolare congiunto?
+  original_question: Che cosa è un titolare congiunto?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:13
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: definizione titolare congiunto trattamento dati personali GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-47b5e3ea
+  text: Can I transfer personal data outside the European Economic Area (EEA)?
+  original_question: Can I transfer personal data outside the European Economic Area (EEA)?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=2
+  pair_key: edpb_sme_faq:2:1
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: multi_hop
+  search_query: transfer personal data outside European Economic Area EEA conditions legal basis adequacy
+    decision standard contractual clauses derogations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-it-10899e1b
+  text: Dove trovare ulteriori informazioni?
+  original_question: Dove trovare ulteriori informazioni?
+  lang: it
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:8
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-8d55449e
+  text: Are there formal categorisations of the different types of AI systems in the Act such as GenAI,
+    Conversational AI, AI assistants? Is there a list with concrete examples?
+  original_question: Are there formal categorisations of the different types of AI systems in the Act
+    such as GenAI, Conversational AI, AI assistants? Is there a list with concrete examples?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:5
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: categorisation types of AI systems GenAI Conversational AI assistants examples AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-ec093bb9
+  text: Le misure di sicurezza integrate, come i filtri di uscita, incidono sulla classificazione come
+    modello di IA per finalità generali con rischio sistemico?
+  original_question: Le misure di sicurezza integrate, come i filtri di uscita, incidono sulla classificazione
+    come modello di IA per finalità generali con rischio sistemico?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=4
+  pair_key: ai_act_service_desk:4:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: modello di IA per finalità generali rischio sistemico misure di sicurezza integrate filtri
+    di uscita classificazione
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-a5ec9d1c
+  text: Should I appoint a Data Protection Officer (DPO)?
+  original_question: Should I appoint a Data Protection Officer (DPO)?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:18
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: multi_hop
+  search_query: Data Protection Officer appointment requirements GDPR Article 37 public authority processing
+    large scale sensitive data
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-b1881589
+  text: Cosa sono gli spazi di sperimentazione normativa per l'IA e in che modo possono partecipare i
+    fornitori/datori di lavoro?
+  original_question: Cosa sono gli spazi di sperimentazione normativa per l'IA e in che modo possono partecipare
+    i fornitori/datori di lavoro?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=5
+  pair_key: ai_act_service_desk:5:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: spazi di sperimentazione normativa AI Act sandbox fornitori datori di lavoro partecipazione
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-00d169bf
+  text: When will the enforcement start? Is a company already late/at risk if it has not yet an established
+    AI literacy initiative?
+  original_question: When will the enforcement start? Is a company already late/at risk if it has not
+    yet an established AI literacy initiative?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:20
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: AI Act enforcement date entry into force AI literacy obligation
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-8c261120
+  text: When it comes to compliance with article 4 of the AI Act, are there requirements for specific
+    industries, including financial services and healthcare?
+  original_question: When it comes to compliance with article 4 of the AI Act, are there requirements
+    for specific industries, including financial services and healthcare?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:11
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: article 4 AI Act requirements specific industries financial services healthcare high-risk
+    AI systems
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-e62a6185
+  text: What would be the role of standardisation in the AI Act?
+  original_question: What would be the role of standardisation in the AI Act?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: ruolo standardizzazione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-it-3b4d15c2
+  text: Quale testo generato o manipolato dall'IA deve essere chiaramente etichettato dai deployer?
+  original_question: Quale testo generato o manipolato dall'IA deve essere chiaramente etichettato dai
+    deployer?
+  lang: it
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: etichettatura contenuti generati o manipolati dall'IA obblighi deployer AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-c095f35d
+  text: If someone fine-tunes or otherwise modifies a model, do they have to comply with the obligations
+    for providers of general-purpose AI models?
+  original_question: If someone fine-tunes or otherwise modifies a model, do they have to comply with
+    the obligations for providers of general-purpose AI models?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: fine-tuning modifying general-purpose AI model provider obligations compliance
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-adcd75dc
+  text: Anche gli approcci "basati sulla logica" o "basati sulla conoscenza" rientrano nella definizione
+    di sistema di IA?
+  original_question: Anche gli approcci "basati sulla logica" o "basati sulla conoscenza" rientrano nella
+    definizione di sistema di IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=1
+  pair_key: ai_act_service_desk:1:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definizione sistema di IA approcci basati sulla logica basati sulla conoscenza AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-6a6cd9ad
+  text: When does enforcement start?
+  original_question: When does enforcement start?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq
+  pair_key: ai_act_service_desk:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - gdpr
+  - nis2
+  - it_ai_law
+  complexity: simple
+  search_query: enforcement start date entry into force application date
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-f2464460
+  text: Posso trattare i dati personali solo quando ho il consenso dell'individuo?
+  original_question: Posso trattare i dati personali solo quando ho il consenso dell'individuo?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=2
+  pair_key: edpb_sme_faq:2:0
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: base giuridica trattamento dati personali consenso
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-75d52b06
+  text: Who will be enforcing article 4 and on which basis?
+  original_question: Who will be enforcing article 4 and on which basis?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:21
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: enforcement article 4 AI Act supervisory authorities
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-6a826b69
+  text: Il regolamento sull'IA è adeguato alle esigenze future?
+  original_question: Il regolamento sull'IA è adeguato alle esigenze future?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: adeguatezza futuro AI Act esigenze future regolamentazione
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-4eaf18cf
+  text: When does the AI Act go into effect? What is its timeline for implementation?
+  original_question: When does the AI Act go into effect? What is its timeline for implementation?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Act entry into force implementation timeline application date
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-e148e66e
+  text: Quando sarà pienamente applicabile il regolamento sull'IA?
+  original_question: Quando sarà pienamente applicabile il regolamento sull'IA?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:19
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: applicazione piena regolamento IA AI Act entrata in vigore
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-937facd2
+  text: What is the AI Act, and what are its objectives?
+  original_question: What is the AI Act, and what are its objectives?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Act objectives definition
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-f96716ed
+  text: Qual è la differenza tra l'elenco dei casi d'uso e l'elenco dei settori di cui all'allegato III?
+  original_question: Qual è la differenza tra l'elenco dei casi d'uso e l'elenco dei settori di cui all'allegato
+    III?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: allegato III AI Act elenco casi d'uso elenco settori differenza
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-c775f237
+  text: How will the AI regulatory sandboxes and the AI Act Service Desk interact with each other?
+  original_question: How will the AI regulatory sandboxes and the AI Act Service Desk interact with each
+    other?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=6
+  pair_key: ai_act_service_desk:6:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: AI regulatory sandboxes AI Act Service Desk interaction cooperation
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-50bc885b
+  text: Cosa significa trattamento dei dati personali?
+  original_question: Cosa significa trattamento dei dati personali?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:6
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: definizione trattamento dati personali GDPR articolo 4
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-39b22208
+  text: How and where might one get reading access to the living repository?
+  original_question: How and where might one get reading access to the living repository?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:33
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-2bee6a79
+  text: Quali informazioni devo comunicare/condividere con le persone interessate?
+  original_question: Quali informazioni devo comunicare/condividere con le persone interessate?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=2
+  pair_key: edpb_sme_faq:2:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - gdpr
+  complexity: multi_hop
+  search_query: informazioni da comunicare persone interessate trasparenza AI Act GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-afe1b006
+  text: When do providers of AI systems have to inform people they are interacting with an AI system?
+  original_question: When do providers of AI systems have to inform people they are interacting with an
+    AI system?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: providers AI systems inform people interacting AI system transparency obligations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-it-4ea98505
+  text: Qual è stato il processo di elaborazione del codice e chi è stato coinvolto?
+  original_question: Qual è stato il processo di elaborazione del codice e chi è stato coinvolto?
+  lang: it
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:1
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-54a00c75
+  text: What consequences could an organisation face if they are considered to not comply with Article
+    4 of the AI Act? In what part of Chapter XII is this set out?
+  original_question: What consequences could an organisation face if they are considered to not comply
+    with Article 4 of the AI Act? In what part of Chapter XII is this set out?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:23
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: Article 4 AI Act consequences non-compliance Chapter XII
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-406cc90a
+  text: Quale Stato membro avrà giurisdizione sulle entità che rientrano nell'ambito di applicazione della
+    NIS 2?
+  original_question: Quale Stato membro avrà giurisdizione sulle entità che rientrano nell'ambito di applicazione
+    della NIS 2?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:8
+  reworded: false
+  intent: qa
+  acts:
+  - nis2
+  complexity: simple
+  search_query: giurisdizione Stati membri NIS2 entità
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-c5e844ea
+  text: When do providers of AI systems have to mark the outputs of their generative AI systems and ensure
+    their detectability?
+  original_question: When do providers of AI systems have to mark the outputs of their generative AI systems
+    and ensure their detectability?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: marking outputs generative AI systems detectability AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-b8ac9002
+  text: Does a company, whose employees are using an AI tool with a human-in-the-loop approach, comply
+    with the AI training with internal resources?
+  original_question: Does a company, whose employees are using an AI tool with a human-in-the-loop approach,
+    comply with the AI training with internal resources?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:14
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI training internal resources human-in-the-loop compliance AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-9f851be9
+  text: Will the AI Act apply to the systems already used on the market?
+  original_question: Will the AI Act apply to the systems already used on the market?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:5
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Act applicability systems already on the market existing systems
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-1a0953c1
+  text: In che modo la legge sull'IA si applica ai modelli di IA per finalità generali rilasciati come
+    open source?
+  original_question: In che modo la legge sull'IA si applica ai modelli di IA per finalità generali rilasciati
+    come open source?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=5
+  pair_key: ai_act_service_desk:5:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - it_ai_law
+  complexity: multi_hop
+  search_query: modelli di IA per finalità generali open source obblighi trasparenza AI Act legge italiana
+    IA
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-8bb5982f
+  text: 'Regarding private enforcement: does this imply that employees may sue their employers if they
+    feel they did not receive adequate training? Could you outline how the police or a law firm might
+    help?'
+  original_question: 'Regarding private enforcement: does this imply that employees may sue their employers
+    if they feel they did not receive adequate training? Could you outline how the police or a law firm
+    might help?'
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:26
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  - it_ai_law
+  complexity: multi_hop
+  search_query: private enforcement employees sue employers training obligations AI Act Italian AI law
+    workplace
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-it-18beef8b
+  text: Quali poteri di esecuzione ha l'Ufficio per l'IA?
+  original_question: Quali poteri di esecuzione ha l'Ufficio per l'IA?
+  lang: it
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:14
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: poteri di esecuzione Ufficio per l'IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-947eaf3d
+  text: 'AI literacy extends to other persons acting on deployer’s behalf: should any service provider
+    using AI have a contractual obligation to demonstrate AI literacy?'
+  original_question: 'AI literacy extends to other persons acting on deployer’s behalf: should any service
+    provider using AI have a contractual obligation to demonstrate AI literacy?'
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:12
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy deployer service provider contractual obligation AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-d55a10d9
+  text: Posso pubblicare i nomi dei vincitori di un concorso sul sito web della mia organizzazione?
+  original_question: Posso pubblicare i nomi dei vincitori di un concorso sul sito web della mia organizzazione?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:14
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-0411d542
+  text: What are the new timelines proposed?
+  original_question: What are the new timelines proposed?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq
+  pair_key: ai_act_service_desk:0:5
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-11d0cbd2
+  text: Quali modifiche alle norme sull'alfabetizzazione in materia di IA di cui all'articolo 4 ha proposto
+    la Commissione nell'omnibus digitale presentato il 19 novembre 2025?
+  original_question: Quali modifiche alle norme sull'alfabetizzazione in materia di IA di cui all'articolo
+    4 ha proposto la Commissione nell'omnibus digitale presentato il 19 novembre 2025?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:19
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: articolo 4 alfabetizzazione in materia di IA Commissione proposta omnibus digitale 19
+    novembre 2025
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-e069e6f5
+  text: Why is a European Artificial Intelligence Board needed and what will it do?
+  original_question: Why is a European Artificial Intelligence Board needed and what will it do?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:21
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: European Artificial Intelligence Board purpose functions AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-dc418945
+  text: In che modo le norme miglioreranno la cooperazione?
+  original_question: In che modo le norme miglioreranno la cooperazione?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:9
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-en-343afaad
+  text: How will the NIS2 strengthen and streamline security requirements and incident reporting obligations
+    of the entities?
+  original_question: How will the NIS2 strengthen and streamline security requirements and incident reporting
+    obligations of the entities?
+  lang: en
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:5
+  reworded: false
+  intent: qa
+  acts:
+  - nis2
+  complexity: multi_hop
+  search_query: NIS2 security requirements incident reporting obligations entities streamlined
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-it-d9ee0815
+  text: Cos'è un fornitore di un modello di IA per finalità generali?
+  original_question: Cos'è un fornitore di un modello di IA per finalità generali?
+  lang: it
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definizione fornitore modello IA finalità generali AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-9eecc9f3
+  text: What is not part of the Code of Practice?
+  original_question: What is not part of the Code of Practice?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:9
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-96d718d7
+  text: In che modo l'articolo 4 del regolamento sull'IA si applica ai paesi al di fuori dell'UE che sono
+    disposti a fornire servizi ai paesi con sede nell'UE?
+  original_question: In che modo l'articolo 4 del regolamento sull'IA si applica ai paesi al di fuori
+    dell'UE che sono disposti a fornire servizi ai paesi con sede nell'UE?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:24
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: articolo 4 regolamento IA extraterritorialità paesi extra UE fornitori servizi
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-e33cb601
+  text: Are revisions to the AI Act expected in the near future?
+  original_question: Are revisions to the AI Act expected in the near future?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=1
+  pair_key: ai_act_service_desk:1:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: revisions AI Act future amendments
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-4a5400da
+  text: Quali documenti/valutazioni sono necessari affinché i fornitori di sistemi di IA ad alto rischio
+    rispettino la legge sull'IA?
+  original_question: Quali documenti/valutazioni sono necessari affinché i fornitori di sistemi di IA
+    ad alto rischio rispettino la legge sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: documenti valutazioni fornitori sistemi IA ad alto rischio conformità AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-f845b1f9
+  text: Does the AI Office offer AI literacy basic courses for citizens or do you have already trainings
+    on AI that you recommend?
+  original_question: Does the AI Office offer AI literacy basic courses for citizens or do you have already
+    trainings on AI that you recommend?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:35
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Office AI literacy courses citizens training recommendations
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-d0f8e731
+  text: In che modo l'ufficio per l'IA intende sostenere le agenzie dell'UE nello sviluppo dei loro programmi
+    di alfabetizzazione in materia di IA?
+  original_question: In che modo l'ufficio per l'IA intende sostenere le agenzie dell'UE nello sviluppo
+    dei loro programmi di alfabetizzazione in materia di IA?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:30
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: ufficio per l'IA sostegno agenzie UE programmi alfabetizzazione intelligenza artificiale
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-7cb01563
+  text: What is the difference between pseudonymised data and anonymised data?
+  original_question: What is the difference between pseudonymised data and anonymised data?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:9
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: difference pseudonymised data anonymised data GDPR definition
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-93afcc13
+  text: Quale ruolo svolge il patto per l'IA nell'attuazione del regolamento sull'IA?
+  original_question: Quale ruolo svolge il patto per l'IA nell'attuazione del regolamento sull'IA?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:23
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: ruolo patto per l'IA attuazione regolamento IA AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-4075cb48
+  text: What are obligations of deployers of high-risk AI systems?
+  original_question: What are obligations of deployers of high-risk AI systems?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: obligations deployers high-risk AI systems
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-291e6706
+  text: Poiché l'addestramento è specifico per il contesto, l'Ufficio per l'IA pubblicherà orientamenti
+    per i fornitori di sistemi di IA ad alto rischio di cui all'allegato III, al fine di assisterli su
+    questo fronte?
+  original_question: Poiché l'addestramento è specifico per il contesto, l'Ufficio per l'IA pubblicherà
+    orientamenti per i fornitori di sistemi di IA ad alto rischio di cui all'allegato III, al fine di
+    assisterli su questo fronte?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:28
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: Ufficio per l'IA orientamenti fornitori sistemi di IA ad alto rischio allegato III
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-c87bccad
+  text: When is a general-purpose AI model one with systemic risk?
+  original_question: When is a general-purpose AI model one with systemic risk?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=4
+  pair_key: ai_act_service_desk:4:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: general-purpose AI model systemic risk definition AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-24d4baf3
+  text: Quali sono gli elementi chiave della direttiva NIS2?
+  original_question: Quali sono gli elementi chiave della direttiva NIS2?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:3
+  reworded: false
+  intent: qa
+  acts:
+  - nis2
+  complexity: simple
+  search_query: elementi chiave direttiva NIS2 obblighi entità essenziali importanti
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-3d92884c
+  text: Will guidelines be issued for prohibited AI systems?
+  original_question: Will guidelines be issued for prohibited AI systems?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=2
+  pair_key: ai_act_service_desk:2:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: prohibited AI systems guidelines issued AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-59551498
+  text: Posso installare una videocamera di sorveglianza a circuito chiuso nei miei locali commerciali
+    per proteggere la mia proprietà?
+  original_question: Posso installare una videocamera di sorveglianza a circuito chiuso nei miei locali
+    commerciali per proteggere la mia proprietà?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=2
+  pair_key: edpb_sme_faq:2:4
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-7590947a
+  text: How does the Code of Practice take into account the needs of start-ups?
+  original_question: How does the Code of Practice take into account the needs of start-ups?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:11
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-4a9b0284
+  text: È possibile trattare i dati particolari (dati sensibili)?
+  original_question: È possibile trattare i dati particolari (dati sensibili)?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: dati particolari dati sensibili trattamento base giuridica
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-en-2c602815
+  text: How can companies ensure AI competency (e.g., employee training)?
+  original_question: How can companies ensure AI competency (e.g., employee training)?
+  lang: en
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/en/faq?page=2
+  pair_key: ai_act_service_desk:2:4
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI competency employee training obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: nis2_faq-it-34c4b8cb
+  text: In che modo la crisi COVID-19 ha influenzato la nuova direttiva?
+  original_question: In che modo la crisi COVID-19 ha influenzato la nuova direttiva?
+  lang: it
+  source: nis2_faq
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/directive-measures-high-common-level-cybersecurity-across-union-nis2-directive-faqs
+  pair_key: nis2_faq:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - nis2
+  complexity: simple
+  search_query: influenza crisi COVID-19 direttiva NIS2
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-28ed8551
+  text: How does the Code of Practice on transparent generative AI systems interact with the recent Code
+    of Practice on General-Purpose AI?
+  original_question: How does the Code of Practice on transparent generative AI systems interact with
+    the recent Code of Practice on General-Purpose AI?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: Code of Practice transparent generative AI systems General-Purpose AI AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-c48030da
+  text: Do we have a risk-based approach on following the AI Literacy requirements of article 4 of the
+    AI Act?
+  original_question: Do we have a risk-based approach on following the AI Literacy requirements of article
+    4 of the AI Act?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI literacy requirements article 4 AI Act risk-based approach
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_art50_transparency-en-4b8e8c97
+  text: Who is a provider of an AI system and what transparency obligations apply to them?
+  original_question: Who is a provider of an AI system and what transparency obligations apply to them?
+  lang: en
+  source: ai_act_art50_transparency
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+  pair_key: ai_act_art50_transparency:0:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definition of provider AI system transparency obligations AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-it-c4fa4943
+  text: In che modo le organizzazioni del settore potrebbero essere di aiuto per lo sviluppo dell'alfabetizzazione
+    in materia di IA?
+  original_question: In che modo le organizzazioni del settore potrebbero essere di aiuto per lo sviluppo
+    dell'alfabetizzazione in materia di IA?
+  lang: it
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:32
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: alfabetizzazione in materia di IA organizzazioni settore AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-3a9846a0
+  text: As a data controller I have collected individuals’ personal data from a third party, what do I
+    need to do to be compliant?
+  original_question: As a data controller I have collected individuals’ personal data from a third party,
+    what do I need to do to be compliant?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:16
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: data controller personal data collected from third party compliance obligations information
+    to data subject
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-it-2e1dc9a8
+  text: Se qualcuno utilizza un modello open source, deve rispettare gli obblighi per i fornitori di modelli
+    di IA per finalità generali?
+  original_question: Se qualcuno utilizza un modello open source, deve rispettare gli obblighi per i fornitori
+    di modelli di IA per finalità generali?
+  lang: it
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:5
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: obblighi fornitori modelli IA per finalità generali open source
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-21b885f5
+  text: How do I know whether an AI system is high-risk?
+  original_question: How do I know whether an AI system is high-risk?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: high-risk AI system classification criteria AI Act Annex III
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-31dfeaf6
+  text: Che cosa costituisce un conflitto di interessi per un Responsabile della protezione dei dati (RPD)?
+  original_question: Che cosa costituisce un conflitto di interessi per un Responsabile della protezione
+    dei dati (RPD)?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:8
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: conflitto di interessi responsabile protezione dati GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-04b76d71
+  text: Do the obligations for providers of general-purpose AI models apply in the development phase?
+  original_question: Do the obligations for providers of general-purpose AI models apply in the development
+    phase?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:6
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: obligations providers general-purpose AI models development phase
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-d3bba02b
+  text: Che cos'è un sistema di IA per finalità generali (GPAI)?
+  original_question: Che cos'è un sistema di IA per finalità generali (GPAI)?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definizione sistema di IA per finalità generali GPAI AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-266b7a60
+  text: Why do we need to regulate the use of Artificial Intelligence?
+  original_question: Why do we need to regulate the use of Artificial Intelligence?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:0
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: reasons for regulating artificial intelligence AI Act objectives
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-938d9df3
+  text: Le entità possono determinare contrattualmente chi è il fornitore?
+  original_question: Le entità possono determinare contrattualmente chi è il fornitore?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=4
+  pair_key: ai_act_service_desk:4:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definizione fornitore AI Act contratto entità
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-d863c084
+  text: To whom does the AI Act apply?
+  original_question: To whom does the AI Act apply?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: scope of application AI Act who does it apply to
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-9d23defa
+  text: In quanto tempo devo rispondere a una richiesta di accesso?
+  original_question: In quanto tempo devo rispondere a una richiesta di accesso?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:5
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: termine risposta richiesta accesso dati personali articolo 15 GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-edf006af
+  text: Do I need a record of processing?
+  original_question: Do I need a record of processing?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=1
+  pair_key: edpb_sme_faq:1:7
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: record of processing activities GDPR Article 30
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-1dd19e59
+  text: Qualche esempio di casi d'uso ad alto rischio quali definiti nell'allegato III?
+  original_question: Qualche esempio di casi d'uso ad alto rischio quali definiti nell'allegato III?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:7
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: casi d'uso ad alto rischio allegato III AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-7ac7ded4
+  text: How can SMEs with limited resources ensure that their employees acquire the necessary AI literacy?
+    Are there specific training initiatives or EU support programs?
+  original_question: How can SMEs with limited resources ensure that their employees acquire the necessary
+    AI literacy? Are there specific training initiatives or EU support programs?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:34
+  reworded: false
+  intent: qa
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-cd9b3c59
+  text: Che tipo di sistemi di IA possono essere testati con uno spazio di sperimentazione normativa per
+    l'IA?
+  original_question: Che tipo di sistemi di IA possono essere testati con uno spazio di sperimentazione
+    normativa per l'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=5
+  pair_key: ai_act_service_desk:5:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: spazio di sperimentazione normativa per l'IA AI Act regulatory sandbox
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-aeb25c5d
+  text: Do AI systems play a role in the Code of Practice?
+  original_question: Do AI systems play a role in the Code of Practice?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:10
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI systems Code of Practice AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-074e9ed3
+  text: Come posso sapere quali misure di sicurezza devo adottare?
+  original_question: Come posso sapere quali misure di sicurezza devo adottare?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:15
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-7a4d85a7
+  text: How does the Commission put in place Article 4 of the AI Act in terms of its own employees?
+  original_question: How does the Commission put in place Article 4 of the AI Act in terms of its own
+    employees?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:29
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: Article 4 AI Act Commission employees implementation
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-14d86f4a
+  text: Che cos'è il codice di condotta dell'IA per finalità generali?
+  original_question: Che cos'è il codice di condotta dell'IA per finalità generali?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=5
+  pair_key: ai_act_service_desk:5:2
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: codice di condotta IA per finalità generali AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-469326ef
+  text: Why are particular rules needed for remote biometric identification?
+  original_question: Why are particular rules needed for remote biometric identification?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:12
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: remote biometric identification rules AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-f3d3372a
+  text: Come posso tenere il passo con il lavoro dell'EDPB?
+  original_question: Come posso tenere il passo con il lavoro dell'EDPB?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:11
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-en-238373a5
+  text: How can general-purpose AI providers adhere to the Code, and what are the benefits?
+  original_question: How can general-purpose AI providers adhere to the Code, and what are the benefits?
+  lang: en
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:2
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-8c7c56e8
+  text: Quando un modello si qualifica come modello di IA per finalità generali?
+  original_question: Quando un modello si qualifica come modello di IA per finalità generali?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:9
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: modello di IA per finalità generali definizione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-en-bcdcf58a
+  text: Does the AI Act contain provisions regarding environmental protection and sustainability?
+  original_question: Does the AI Act contain provisions regarding environmental protection and sustainability?
+  lang: en
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:26
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: environmental protection sustainability AI Act provisions
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-bd0f410f
+  text: I dati relativi all'ubicazione sono considerati dati biometrici ai sensi della legge sull'IA?
+  original_question: I dati relativi all'ubicazione sono considerati dati biometrici ai sensi della legge
+    sull'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=3
+  pair_key: ai_act_service_desk:3:3
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: dati biometrici definizione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-30e9364d
+  text: I am organising an event as part of my business activities, can I make photos and videos of the
+    event and the people attending?
+  original_question: I am organising an event as part of my business activities, can I make photos and
+    videos of the event and the people attending?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=1
+  pair_key: edpb_sme_faq:1:15
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-7a81889d
+  text: Che cosa sono i dati particolari (sensibili)?
+  original_question: Che cosa sono i dati particolari (sensibili)?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it
+  pair_key: edpb_sme_faq:0:11
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: dati particolari sensibili definizione categoria dati personali
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-aba23d65
+  text: Who is data controller and who is data processor?
+  original_question: Who is data controller and who is data processor?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:10
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: definition data controller data processor GDPR Article 4
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-2a2afaf7
+  text: Come posso accedere ai programmi di finanziamento relativi all'IA?
+  original_question: Come posso accedere ai programmi di finanziamento relativi all'IA?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=2
+  pair_key: ai_act_service_desk:2:2
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-cfe3f33f
+  text: What are the sanctions if my organisation does not comply with the GDPR or if my processing violates
+    the GDPR?
+  original_question: What are the sanctions if my organisation does not comply with the GDPR or if my
+    processing violates the GDPR?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en?page=2
+  pair_key: edpb_sme_faq:2:6
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: sanctions non compliance GDPR violations fines administrative penalties
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-9ef309d6
+  text: Cos'è una valutazione d'impatto sulla protezione dei dati e quando è obbligatoria?
+  original_question: Cos'è una valutazione d'impatto sulla protezione dei dati e quando è obbligatoria?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=1
+  pair_key: edpb_sme_faq:1:19
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: valutazione d'impatto sulla protezione dei dati DPIA quando obbligatoria GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-en-a04620b9
+  text: Who can fulfil the role of Data Protection Officer (DPO)?
+  original_question: Who can fulfil the role of Data Protection Officer (DPO)?
+  lang: en
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_en
+  pair_key: edpb_sme_faq:0:12
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: Data Protection Officer DPO requirements qualifications appointment GDPR Article 37 38
+    39
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-82a5a705
+  text: Come è stato scritto il codice di buone pratiche sull'IA per finalità generali e come funziona?
+  original_question: Come è stato scritto il codice di buone pratiche sull'IA per finalità generali e
+    come funziona?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:17
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: codice di buone pratiche intelligenza artificiale finalità generali trasparenza
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-en-e622f42f
+  text: What are the next steps after the Code is published?
+  original_question: What are the next steps after the Code is published?
+  lang: en
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:4
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: edpb_sme_faq-it-2f92c151
+  text: Cosa dovrebbe essere incluso in un contratto di titolare-responsabile del trattamento?
+  original_question: Cosa dovrebbe essere incluso in un contratto di titolare-responsabile del trattamento?
+  lang: it
+  source: edpb_sme_faq
+  source_url: https://www.edpb.europa.eu/sme/find-practical-info/faq_it?page=2
+  pair_key: edpb_sme_faq:2:2
+  reworded: false
+  intent: qa
+  acts:
+  - gdpr
+  complexity: simple
+  search_query: contratto titolare responsabile trattamento dati personali contenuto obblighi articolo
+    28 GDPR
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-fe5080f7
+  text: When market surveillance authorities are designated, could they impose penalties for non-compliance
+    starting from 2 February 2025? Are we to expect a difference in this assessment by national authorities?
+  original_question: When market surveillance authorities are designated, could they impose penalties
+    for non-compliance starting from 2 February 2025? Are we to expect a difference in this assessment
+    by national authorities?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:22
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: market surveillance authorities penalties non-compliance enforcement date 2 February 2025
+    national authorities
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_act_service_desk-it-3eedabc7
+  text: Cosa significa "approccio basato sul rischio"?
+  original_question: Cosa significa "approccio basato sul rischio"?
+  lang: it
+  source: ai_act_service_desk
+  source_url: https://ai-act-service-desk.ec.europa.eu/it/faq?page=1
+  pair_key: ai_act_service_desk:1:8
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: approccio basato sul rischio definizione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_qa-en-1dec5c3c
+  text: What are general-purpose AI models?
+  original_question: What are general-purpose AI models?
+  lang: en
+  source: gpai_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers
+  pair_key: gpai_qa:0:1
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: definition general-purpose AI model AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-c935fe81
+  text: Can we consider people with a degree/experience in AI development as AI literate (in the context
+    of article 4 of the AI Act) without taking any further action?
+  original_question: Can we consider people with a degree/experience in AI development as AI literate
+    (in the context of article 4 of the AI Act) without taking any further action?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:15
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: multi_hop
+  search_query: AI literacy definition article 4 AI Act degree experience AI development
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: gpai_code_of_practice_qa-en-7395bda7
+  text: How will the Code be updated?
+  original_question: How will the Code be updated?
+  lang: en
+  source: gpai_code_of_practice_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai
+  pair_key: gpai_code_of_practice_qa:0:5
+  reworded: false
+  intent: out_of_scope
+  acts: []
+  complexity: simple
+  search_query: ''
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: navigating_ai_act-it-ef1cfacc
+  text: In che modo lo sportello di servizi del regolamento sull'IA sostiene l'attuazione del regolamento?
+  original_question: In che modo lo sportello di servizi del regolamento sull'IA sostiene l'attuazione
+    del regolamento?
+  lang: it
+  source: navigating_ai_act
+  source_url: https://digital-strategy.ec.europa.eu/it/faqs/navigating-ai-act
+  pair_key: navigating_ai_act:0:24
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: sportello di servizi regolamento sull'IA attuazione AI Act
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false
+- id: ai_literacy_qa-en-2324d3b1
+  text: Will the AI Office issue guidelines on Article 4 of the AI Act like the guideline for prohibited
+    systems published or something comparable or will this be a task for Member States?
+  original_question: Will the AI Office issue guidelines on Article 4 of the AI Act like the guideline
+    for prohibited systems published or something comparable or will this be a task for Member States?
+  lang: en
+  source: ai_literacy_qa
+  source_url: https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers
+  pair_key: ai_literacy_qa:0:27
+  reworded: false
+  intent: qa
+  acts:
+  - ai_act
+  complexity: simple
+  search_query: AI Office guidelines Article 4 AI Act prohibited systems
+  contested: false
+  relevant_provisions: []
+  notes: ''
+  reviewed: false

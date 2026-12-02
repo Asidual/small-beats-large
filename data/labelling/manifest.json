@@ -1,0 +1,42 @@
+{
+  "stage": "prefill",
+  "timestamp_utc": "2026-12-02T14:11:06+00:00",
+  "git_commit": "27532d6cc32fdf36509f72824551bdb08fc88cf1",
+  "git_dirty": true,
+  "python": "3.12.14",
+  "inputs": [
+    {
+      "path": "data/sources/faq/candidates.jsonl",
+      "sha256": "9dc62c19a9a0cb1c8afea617b43726a600bfac55ba5b821d2ab9c24d232e2794",
+      "bytes": 271184
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/labelling/public_review.yaml",
+      "sha256": "26a131a499ecf162505a046d0eefab597bf73a3b627a09370a53d43d6883dd4c",
+      "bytes": 126092
+    }
+  ],
+  "extra": {
+    "endpoint": {
+      "name": "local-prefill",
+      "base_url": "http://127.0.0.1:8083/v1",
+      "model": "prefill",
+      "api_key_env": null,
+      "supports_json_schema": true,
+      "local": true,
+      "price": null,
+      "min_interval_s": 0.0
+    },
+    "sample": 210,
+    "seed": 13,
+    "failed": 0,
+    "served": {
+      "model_file": "Qwen3.5-35B-A3B-Q4_K_M.gguf",
+      "server_build": "b12921-08dc1cea9"
+    },
+    "server_flags": "-ngl 99 -c 8192 --jinja --reasoning-budget 0 -np 1",
+    "wall_time_s": 211
+  }
+}
