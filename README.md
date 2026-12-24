@@ -39,6 +39,22 @@ The stages available today are `sources`, `prefill`, `testset`, `generate`, `ded
 
 On Windows, if you redirect the output of `sbl --help` to a file, set `PYTHONUTF8=1` first: the help text has characters the default code page lacks.
 
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `src/sbl/` | the package behind `uv run sbl`: `cli.py` is the entry point, with one module per stage (`prefill`, `testset`, `generate`, `dedup`, `devset`) plus the shared code (data I/O, output schema, model client, manifests, test-set freeze guard) |
+| `src/sbl/sources/` | collectors for the public source material: FAQ pages and legal texts |
+| `src/sbl/evaluate/` | runs a model configuration on a split, then scores it |
+| `configs/` | `endpoints.yaml` lists the model servers, without keys; `eval/` has one file per evaluated configuration; `train-env-windows-rocm.txt` is the training environment for Windows + AMD |
+| `data/sources/` | the collected public material, with its [attribution](data/sources/ATTRIBUTION.md) |
+| `data/labelling/` | the files the author labels to build the test set ([how to](docs/labelling-howto.md)) |
+| `data/testset/` | the test set; for now only the canary string that marks its data |
+| `prompts/`, `schema/` | versioned prompts and the router's output schema |
+| `scripts/` | the LoRA feasibility check ([result](docs/spike-2026-12.md)), not the training stage |
+| `tests/` | pytest suite; `tests/fixtures/` holds the sample FAQ and legal pages the collectors are tested on |
+| `docs/` | status, setup, labelling guide, design and plans |
+
 ## Task
 
 A query router for [ai-act-navigator](https://github.com/Asidual/ai-act-navigator): given a user message about the AI Act, GDPR, NIS2 or the Italian AI law (Italian or English), output the intent, the acts involved, whether it needs the cheap or the strong tier, and a rewritten search query. Details in the design document.
