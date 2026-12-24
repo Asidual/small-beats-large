@@ -25,6 +25,20 @@ A fixed held-out set, written before any training data, compares four setups:
 
 The write-up states two things separately: how much of the gain comes from choosing a smaller base model, and how much from fine-tuning. It also checks for regressions on general ability, and ends with a plain answer on when fine-tuning is worth it and when it is not.
 
+## Run it
+
+Needs [uv](https://docs.astral.sh/uv/), which also installs the pinned Python 3.12.
+
+```
+uv sync
+uv run pytest
+uv run sbl --help
+```
+
+The stages available today are `sources`, `prefill`, `testset`, `generate`, `dedup`, `devset` and `eval`; each has its own `--help`. The test set is not labelled and frozen yet, so `generate` refuses to run and there is nothing to evaluate: [docs/STATUS.md](docs/STATUS.md) says what is missing. Models, tools and the training environment: [docs/setup/README.md](docs/setup/README.md) and [docs/setup/assets.md](docs/setup/assets.md).
+
+On Windows, if you redirect the output of `sbl --help` to a file, set `PYTHONUTF8=1` first: the help text has characters the default code page lacks.
+
 ## Task
 
 A query router for [ai-act-navigator](https://github.com/Asidual/ai-act-navigator): given a user message about the AI Act, GDPR, NIS2 or the Italian AI law (Italian or English), output the intent, the acts involved, whether it needs the cheap or the strong tier, and a rewritten search query. Details in the design document.

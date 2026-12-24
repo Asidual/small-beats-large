@@ -29,7 +29,10 @@ Other machines work; latency and memory numbers will differ.
 4. Copy `.env.example` to `.env` and fill the API keys listed in `assets.md` (free tiers only).
 5. Download the tools and models listed in `assets.md` into the listed paths.
 
-Steps for llama.cpp and each pipeline stage are added here as the plan's tasks land.
+6. Check: `uv run pytest` passes and `uv run sbl --help` lists the pipeline stages.
+
+The local endpoints the pipeline expects are in `configs/endpoints.yaml`, the evaluation
+configurations in `configs/eval/`. How each stage was run so far is in `docs/STATUS.md`.
 
 ## Local training environment (Windows + AMD GPU)
 

@@ -1,10 +1,11 @@
 # Status
 
-Last updated: 2026-12-02
+Last updated: 2026-12-24
 
 ## Where we are
 
-- Milestone: **0–1 (spike, test set, evaluation harness)** — plan written, execution starting.
+- Milestone: **0–1 (spike, test set, evaluation harness)** — in progress on branch `m0-m1-harness`: the code of
+  tasks 1–13 is done; task 14 and the author's labelling come next. No results yet.
 - Design approved: `docs/superpowers/specs/2026-12-02-small-beats-large-router-design.md`.
 - Plan: `docs/superpowers/plans/2026-12-02-m0-m1-spike-testset-harness.md` (15 tasks).
 
